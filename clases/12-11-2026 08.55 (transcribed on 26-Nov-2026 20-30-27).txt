@@ -1,0 +1,651 @@
+original por lo tanto, lo primero que vamos a establecer es que yo tengo una señal alterna de origen original y lo que voy a tener es una caja negra y lo que voy a obtener de manera natural es cobertiva wow ¿se suena así? ahora la referencia de tierra va a estar sobre nivel de tierra y la referencia de tierra va a estar sobre nivel de tierra y la referencia de tierra va a estar sobre nivel de tierra ahora la referencia de tierra va a estar sobre nivel de cd ¿no? ¿sólo de nivel? de referencia va a estar sobre nivel de cd yo lo voy a hacer nomás con el offset ¿no? ah, pero el offset es natural ¿y esto también es natural no? 
+
+no, el offset es natural ¿y el fijador también es natural no? si claro, el fijador es natural pero no lo voy a poner como polarizado pero vale, ojo al diferencia del recortador y del fijador lo que me permitía era no dejar crecer una señal o permitir que crezca a partir de un nivel y el fijador lo que me va a permitir de manera natural es tener un offset sin necesidad de una señal externa ah, y en otra fuente sin otra fuente de manera natural eso quiere decir, entonces yo voy a tener un incremento o un desplazamiento en banditud de la señal de origen con un valor 5 como un perpétuo por lo tanto esta banditud es BP y esta banditud es menos BP 
+
+por lo tanto la banditud completa es BP ¿lo conoces? ¿lo has visto por todos? sí pero eso de menos BP sigue siendo positivo ¿no? el botaje no más para entender que es el punto de referencia ah, ok es el de un pente de 13 es el de un pente de 14 BP BP BP BP BP el botaje de BP 
+
+¿sabes qué? eso quiere decir que sigo teniendo mi señal original solo que ya no va a ser externo directa pulsante ah, pulsante 
+
+solo que no va a estar ni recortada ni limitada va a estar completa se conoce como una señal de polígrafa externa a un nivel de 11 
+
+11 
+
+así 
+
+a ver pulsante o corriente alterna con nivel ok quiere decir que mi montaje pico negativo máximo de manera ideal cero va a pegar en el ovino 
+
+¿qué es la posibilidad de hacer? cero por lo tanto se considera una señal de pulsante en símpusos reales eso no sucede ¿sabes? cuando hagamos la práctica se van a dar cuenta que en realidad eso no sucede vamos a tener un pequeño nivel de offset o se conoce como sub-offset que es el voltaje de polarización del diodo ¿sabes? punto 7 pero pero, ¿qué es lo que hizo origen? ¿cómo? lo que hizo origen que siempre tiene que ir a cero, donde estaba el origen que eran cero volts aproximadamente cero volts pero, pero, pero, pero entonces si quedamos que en práctica rebar no va a aparecer en el origen de cero ¿cómo se vería? ah, por debajo 
+
+o sea, por debajo pasaría el punto 7 
+
+o sea, por debajo pasaría el punto 7 
+
+ok, que hace 2.7 que consume el diodo ok 
+
+si, a 1 ah, por eso si que puede ser 
+
+pregunta, ¿se puede comentar? si, se puede comentar con otro diodo con otro diodo con otras técnicas, pero no es el objetivo ¿cómo se irá con otro diodo? lo ponés en inversa? pues si lo ponés a la salida un diodo que te quede con el voltaje y ya lo resto le hay de voltajes de kinko pero no se lo objetivo, ¿sabes? si se puede, pero no se lo objetivo ok si fuera necesario, se hace ok, atención que este es el diálogo pulsante de corriente directa si fuera necesario, se hace ok ok ok ok ok ok ok ok ok ok ok ok ok si volvés el pico hay otros superboss el doble de BP doble doble lo dobla y lo multiplica por ti 
+
+según ustedes se han contado que si metes un cincuintito que le pone cinco y la salida queda diez o doce el sortés está en doble ah, con un fijador es un fijador pero es un doblador 
+
+si alguien quiere hacer una fuente de cinco volt para tener más o menos cinco volt ¿cuándo puede hacer así? ah, entonces yo lo quería preguntar y que en el crónica potente le llaman convertidores de Cd a Cd pero tengo que hacerlo a C y luego tengo que hacerlo de C Cd lo que le decía su compañero hace rato todas estas técnicas se utilizan para puestos de computación o puestos de desanchero las fuentes de computadoras ¿qué tienen diferencia con nuestra fuente? que es con esta que no utilicen transformador para convertirlas en la alza de la directa lo hacen a través de modulación de esta fuente y utilizan un modulador son de alta generación por eso les pido a un propósito que la práctica la hagan con un estimador diferente de cincuintitos ok 
+
+si yo le estirico esa señal ahora también se ve ¿qué chido? o sea, hay muchas cositas que merecía Oscar alza rato en su momento no lo vemos pero tenemos todas las herramientas para cuando en la industria o ustedes mismos quieran introducir algo más completo que no es el nivel pero ya con ingeniería con una mentira pueden hacer cosas muy chidas solo no olvidar que vamos en la alza y que no se ralpazen 
+
+siempre he dicho que los enseñamos a escribir bien que no nos enseñamos a escribir bien y a leer correctamente podemos ser muy buenos editores o muy buenos editores 
+
+por eso los tecnólogos son muy buenos porque el tecnólogo tiene muy buen nivel 
+
+aunque ya seamos poquito no se ve 
+
+nos estamos extinguiendo como los dinosaurios 
+
+nos vamos a estar extinguiendo y seremos historia y nosotros nos vamos a preparar para venir y nos vamos a preparar 
+
+somos polvo de estrellas, profe 
+
+así que valen mucho 
+
+el cumpleaños de Carl Sagan 
+
+y el un año bueno, ya es un día ayer en el día de la boya de alguna vez si es muerto ya 
+
+la camión de Igro 
+
+1.900 millones de kilómetros 
+
+profesor es que he visto que es como un proyecto que estaba pensado es un sensor que no llega ni muy sucio es como el que no llega ni muy sucio es como el que no llega ni muy sucio entonces para llegar al lado a ver si todos están en el detrás si está el lago un poquito muy sucio si entonces es que está sucio mandarlos como un cerbo bueno, como un tipo de cerbo que mande la agua por otro lado que está un conjunto de filtros para que vea que es el lago y para ver si el agua ya ha cedo o va a volver a pasar por aquí y el lago ya se va a ver y vea que ya está que vuelva a salir la camión para la calle papel previo como se dice para el lago si, si que lo maneja no pasa nada no pasa nada, si está entrando todo sobre todo si se ve si, porque creo que es difícil aceptar los altos porque es un poco complicado 
+
+hay que ser abro de la programada porque también que es un sitio web que va a estar distanciado eso es lo que nosotros vamos a ver que tienes que proponer algo que tu vas a estudiar con o con cual que se vea lo que es además que que se recomienda que tengas cierto nivel no tan exigente no por despedircar porque no son horas puede ser un poco de horas no demeritando tu valor con dividirte todo esto no, no hay problema pero si que tengas muchos de arriba en la agenda que le guardas todo a la cominta pero no me sale la tablista porque las canciones la de esta no ha gustado ya puedo ya estar alzando sobre todo yo que le pude porque de hecho pero ahora de cuenta que al principio decía de hacer todo pero yo me seguía con más de los litros yo por eso digo que la materia es el semáforo por eso digo, cómprate más a lo que está por eso yo dije, voy a hacerlo más del sector y como sitio web, ya lo venderán las empresas y que ellos salgan todo lo que venían claro, claro siempre que muchos videos que veníamos que teníamos que hacer todo nada más era eso algo de construcción de medir las paredes y que mandara todo eso sitio web y que lo hicieran en 3D pero los sensores para medirlos para que lo manda en 3D y todo está bien claro entonces mejor el de agua 
+
+yo creo que hace un picador si entonces pica una señal de corredita terrestrial a otro de 20 y 1 claro, por favor un pincador, una porción de aplicación una de las aplicaciones hay que distincamente de la fuente 
+
+a veces estamos viendo la señal alterna pero la señal alterna puede ser voz, audio yo creo que una aplicación puede ser el momento de demodular una señal para sacar el audio puede ser una de las aplicaciones que se utiliza por ejemplo es internet si vamos a este web web web web internet que significa significa que yo pueda tener en su casa es muy común que tenga la famosa cajita del web y que ahí llegue la señal de la fibra óptica 
+
+bien la fibra óptica es el que está transcurriendo los datos que tiene que ver con los bits con los que están trabajando pero a la vez su cajita necesita una polarización o sea que es un eliminador actualmente existe un sistema como web o internet que significa que por el mismo cable de la señal del alto se invita la señal de polarización orelia orelia ah usted me pone la señal las de mi las estas viendo oscar este se va a sumar aquí estaba medio de reducción me duele ok, entonces señal que señal estoy limpiando por el cable ocupa eso se ve que señal estoy limpiando por el cable así por el mismo cable por el mismo cable y así elimino la señal del polarización por el mismo cable por el mismo cable por el mismo cable y así elimino cableado no estoy eliminando la cuestión de la transmisión de RF o algo así no, tampoco, estoy aprovechando el cableado hay que recordar que en comunicaciones la mejor transmisión es por cable nadie va a sustituir el cable el cable ya cae por cable nadie va a sustituir el cable el cable ya no el cable es lo mejor por el mismo cable por lo tanto la devolución de la transmisión de datos es transmitir la señal de polarización al mismo tiempo que la transmisión de datos está acabado por todos ok, atención por lo tanto también existe el picador polarizado polarizado por eso eso es lo que le quería preguntar si lo ponemos el diodo en vez de directo lo ponemos inverso va para abajo y eso puede ser lo de más 5 y menos 5 de la fuente 
+
+que tan estable es esto si me hago una fuente con esto solo me ejeccionaría bien o ah bueno ah si lo único limitante que tiene estos sistemas es la intensidad la corriente son muy buenos para tensión pero no son buenos para intensidad y ahí necesito otra técnica voy a probar por pausa de corriente y ya 
+
+de pico por dos 
+
+un streaming 
+
+un picador un picador a la salida del otro picador y va a estar más arriba pero el mínimo va a ser más alto si son 5 y 5 4 ah ok porque es un tablador de tensión por favor entonces con un tablador de tensión de tensión con un tablador de tensión en cascada que voy a hacer un multiplicador 
+
+ok la tensión entonces yo puedo tener doblador doblador doblador doblador y poder ir incrementando la tensión solo con el pequeño detalle que cada vez que yo haga un doblaje va a haber menos corriente por los consumos por lo que irmos no hay forma de que conecta es que por ejemplo un compañero Diego tiene un problema con el voltaje y con la corriente que como tenía mucho voltaje la corriente le bajaba mucho y no funcionaba el circuito no hay forma de usar esto y después usar para meter corriente por eso digo hay muchas formas aquí que estoy solucionando el voltaje hay otras técnicas que pueden ser la computación de alta de ILDT con transformadores principalmente toroidales para poder incrementar el consumo de corriente 
+
+esto no lo usan en las entrales eléctricas no esto lo utilizan en las entrales telefónicas todo lo que tiene que ver con el conducto esto no puede dar energía para unas para muy muy baja consumo es que la potencia no va a ser muy alta porque la corriente va a estar bajando y bueno no se si me puede decir pero tengo la duda de si en las centrales de trias como le hacen para multiplicar el voltaje que sale para palastar por ejemplo en las torneras que no multiplican eso ya está establecido profesor con esto se puede hacer un power bank o sea una pila pura nada mas si era lo de la corriente para que se cargue mas rápido nada mas aclarando el power bank es el respaldo de bateria no son baterias de paralelo ya el control de la descala o cálula eso ya es otro rollo osea la misma capacidad de la bateria te va a dar te va a indicar la capacidad de voltaje de tensión y de intensidad pero por ejemplo si el banco de bateria te dice que es de 1000 watt entonces tienes que hacer la conversión si es de 1000 watt a 12 volts entonces tu ya sabes cuantas corrientes vas a tener si tu quieres cargar a este banco de bateria vamos a poner con 100 ampere tienes que bajar el voltaje no no no puedes tener 100 ampere pero tienes que tener tu sistema para que te controle que te metan en la potencia que ahí es donde vienen los apuntos se han preguntado los procesos se han preguntado a ver ha venido el NEOP muy alto no siento que va a haber un tope no va a haber un tope es mi fruturía de autos eléctricos la gente que esta comprando autos eléctricos la gente que esta comprando autos eléctricos la gente que esta comprando autos eléctricos se ha incrementado la compra no tanto por el costo o el auto eléctrico o la capacidad de consumo que vamos a tener sino por la capacidad de los dispositivos de carga porque antes por lo menos los autos eléctricos tendrías que adquirir una fuente para cargar la batería de tu auto que se implicaba pues dependía de las agencias si te lo prestabas si te lo vendías que era una caja un control para controlarla ahora ya no ahora el control esta incluido en el auto a poco ya te has dado la fila si todos lo único que te daré es tu cable conector para que lo comentes a hacer tu cable entonces se van a encontrar ya es mas eficiente entonces la gente dice ya no necesito toda mi caja extra para ser encargado ahora voy a poner el filo profesor y bueno tu verás que va a hacer mas contaminación a los eléctricos el problema de los eléctricos es el desicclado de la batería y el tiempo uso de la batería porque nada más de las baterías tienes que usarla como los datos si no las usas correctamente desde la carga total hasta la descarga entonces vas a subir a un pila y por ejemplo esa vida autista ya que se muera ya que no tenga vida autista ya no va a funcionar esa pila ya no va a funcionar esa pila y esas pilas ya no van a utilizar si se pueden utilizar para abajo osea por ejemplo para grabar osea se pueden utilizar por ejemplo yo en mi casa que es su casa yo utilizo paneles solares pero utilizo paneles solares aislados osea cuando la coluna se va a CP yo tengo un barco de batería y puedo usar paneles solares y si dura mucho tiempo como me ha pasado pues por la noche y cargada de baterías puedes soportar la iluminación, internet 
+
+y bueno todos chuchen y hacen como van y en caso de que se acabe esa pila pues ya agarran la de CP no, no estoy conectado al CP estoy del DAL porque uso baterías que ya dejan de utilizarse en otro lado pero para mi son funcionales osea ya no sirve para arrancar un carro si no es falso si claro, pero entonces se me va a explicar si por algo yo me quiero conectar al CP con el barco de baterías que tengo o con la luz solar yo no no necesito conectar al CP porque no le quiero vender pero bueno todo se puede una vez que mi batería ya no funciona entonces ahora si se mueve no funcionales no se donde la refuncle y si se pone recicla? no es todo la batería pero se puede reciclar quitan las celas ponen otra y esas celas que se tienen como que hacenles así hay sistemas de reciclada para baterías, pero ahí esta el problema México no tiene tanto entonces tienes que exportarlas aclarar el recicle es todo un sistema de gasto entonces en realidad todavía no es tan asustentable como hicieran una autorefina son chidos yo si le supieron que porque el futuro de ustedes es el control no estudia el control sino el control electrónico si, porque todo esta inventado no es así ser mejorarlo optimizar todos que están estudiando el sistema de electrónica mi recomendación es en Ingeria busquen una carrera completaria no se venda no tener esa electrónica porque si se vende no tener esa electrónica para ganar un bid como aquí vamos aquí vamos como dos picadores en Ingeria se van a encontrar más co-publicadores lo mejor es combinarla con la carrera puede ser software software, puede ser metatrónica, puede ser biomédica, puede ser comunicaciones de comunicación pueden hacerlo mezclado junto con la carrera de aquí tenemos carreras de información, software electrónica, metatrónica si alguno de ustedes se vende al diseño industrial no van a ver ya el diseño electrónico ni nada de eso van a ver toda la cuestión de proyectos administración de empresas industrial industria que se vende muy chido que se vende en Ingeria se vende de todo cortos, beneficios, administración si, vende muchas es que como venden de todo ustedes como el jefe porque pueden controlar todo y como tiene ya la electrónica de base pues ya pasa puede ser como jefe de algo de la comunidad organizaciones transportables voy a acabar vendiendo con la carta de terror bueno, está bien con calidad, no hay que venderla mejoramos la calidad ok atención chicos, entonces esta es la introducción al siguiente tema mañana nos vemos si queréis ya platicen con la maestra Raquel ah si, ahorita hablo con ella si lo logro que se hace? para que se cancela la práctica de mañana la de Steve Steve con Raquel cuando ese mañana solo tenemos ellos ya mañana no venía ah yo le digo ahora te que hablar todos cuando vencemos a Raquel cuando vencemos a Raquel comenzamos a Steve allá están los otros Raquel y tenemos más tiempo es que tenemos más tiempo para lo de este o no yo jalo pero bueno en realidad las cosas se quedan bajo por lo que lo más tardado es decir que no se nos va a acabar por lo que ya los dijo Raquel pues les digo que si hiciéramos todo estaríamos a la cama antes de diciembre todos aquí conmigo yo digo que si yo digo que si yo porque no yo te amo donde quedo la boca por si no ah aquí esta bueno entonces por que son dos ojos vamos a pensar lo que preocupo eso les voy a enseñar como lo que ya lo he hecho de youtube y ahora vas allí ¿me manches? no 
+
+a Raquel vamos a abrir la cinta 
+
+no pues no va a estar ahí no me compro 
+
+no 
+
+hola hola hola vamos a hacer un bonito saludo es que ya es que ya yo digo que si no se nos va a hacer este trabajo vamos a ponerlo por allá ah por si pero no lo se porque ya nos cancelan todas las horas más o menos es lo que decía no todos tenemos que la caca por si no se ha hecho y la verdad es que no va a haber difusiones que se puede arrepentir entonces si llegamos en martes o el día que se venga a hacer la profesión a verificar es es que por fecha ya no es yo el que va a ver si usted esta pues no hay problema para no venir mañana 
+
+igual si necesita que no sea que le mandemos por ejemplo yo voy a hacer la casa de la la placa le mandamos otro por correo a todos para que nos paremos tiempo 
+
+para los que ya no tienen la reporte como yo yo le pongo el número 
+
+gracias 
+
+entonces manda a tenerlo para y arrepentir por lo que no se puede por lo que no se puede llamar y por el que y por el que y por el que le den una fila como resumen o no no se le cae nada 
+
+bueno algo para poder ver los temas al mismo tiempo entonces entonces ahí que se puede ir bueno ya ve que camino se llama paso que nada 
+
+ok 
+
+ah cuando me caí es entonces entonces entonces entonces entonces 
+
+ayúdame ayúdame 
+
+ayúdame 
+
+ayúdame 
+
+no te mando mensajes de estas de cien 
+
+para 
+
+Camilo 
+
+Camilo 
+
+Camilo 
+
+Camilo 
+
+te ayudas te ayudas voy yo voy yo 
+
+voy yo 
+
+va va va a en trayz va a en trayz 
+
+voy yo que traigo voy yo que traigo voy yo que traigo 
+
+¿Y este toper? Bueno, ese es el que tiene el chenlo. 
+
+¿Y Brúlio? ¡Ay! ¡Ay! ¡Ay! ¡Ay! ¡Ay! ¡Ay! ¡Ay! ¡Ay! ¡Ay! ¿Y eso? ¡Venga allá! ¡Viva Santiago! ¿Y el que vive en Santiago? ¡Ay! ¡Ay, no hay nada! ¡No hay nada! ¡Viva Santiago! ¿Y dónde va Santiago? ¿Y dónde va Santiago? ¿Y dónde va Santiago? ¿Y dónde va Santiago? ¿Y dónde va Santiago? ¿Y si es en Río Esquivia? ¿Y si está en Río Santiago? ¿No tiene nada? ¿Y no tiene caderas ahí? ¿Y es que es el existente, creo, más contaminado de todo México? ¿Qué? ¿Ajá, es el más contaminado de todo México? ¿Y dónde va Santiago? ¿Qué pedo, güey? ¿Güey, qué pedo? ¿Por qué tomas el nandre? ¿Sí? ¡Eh, eh, eh! No es el camión, güey. ¡No! ¡No! ¡Es que no puedo! ¡No! ¡No! ¡Ah, es que me quedé un chico de casa de sanzá! ¡Ah! ¡Ah! ¡Ah! ¡No, yo no se puedo! ¡Ole, mire! ¡Ah, y salta así al calor! ¡Sí! ¡Ah, salta así al calor! ¿Y al lado? ¿A este lado? ¿Val lado? ¿Val lado? ¿Val lado, ahora? ¿Val lado? 
+
+¡Vamos! ¡Vamos! ¡A este lado! ¡A este lado! ¿Vamos a la base? 
+
+¿Puedo pasar la gana? ¿Y si hay que hacer la gana? 
+
+¿Quién me ha engañado en un pila? 
+
+Siento que te he engañado 
+
+¡Apagamos! 
+
+¡Javi! 
+
+¡Ella pago rock! 
+
+¡GarzoPES.com! 
+
+¡Eeeeh! Hay internet ¡Por favor! 
+
+¡Pues no es mi... 
+
+¡Eeeeh! Hay internet 
+
+¡Otra! 
+
+¡Te sostendí! ¡Ay no! ¡No, Miki! ¡Ahhh! ¡Muy bien! ¡Pues no es mi internet! 
+
+Perdona mi teletreco 
+
+De que te he hecho subir bastante 
+
+Te he hecho subir bastante ¿Tienes ruido? ¡Ay! ¡Ya, ya! ¡Lo he subido! ¡No, pero ya fue de dormecita! 
+
+¡A la madre! ¿Por qué está solo el wax aquí? 
+
+¿Qué chingada está pasando? 
+
+¡Pues no tengo internet! ¡Qué pedo! 
+
+¡Pues no es mi internet! ¡Pues no es mi internet! 
+
+¡Ya le he subido! 
+
+Hasta el año que le han abrimos nada y ya por los 100 ¡Pues no es mi web! ¡Pues no es mi web! ¡Ah! Está allá, allá ¡Pues no es mi web! 
+
+¡Ya, ya! 
+
+¡Ya no es mi web! ¡Pues no es mi web! 
+
+¡Pues no es mi web! ¡No, no! ¡No, no! ¡No es mi web! ¡No es mi web! 
+
+Ok, vamos al pañacilipo para hacer habilidades diferentes ¿Limbo? si de limbo la falta de su lugar para aquí que montada la falta para irnos a un café que le hicieron y yo presenté y te ahí ya te enteraste la puerta la de aquí y te ahí ya te enteraste mañana no hay clase espera te estoy viendo 
+
+wey, ah ya como es que te hablaste wey te he dicho alguna vez yo no me llevo contigo el techo 
+
+o alguna vez lo he hecho gracias 
+
+oja maestro hacemos la parada que hicieron ayer ah si si te traes el techo ahí está eso lo que es 135 sobal ah si si ah tienes mira 
+
+que le hiciste yo nada pero porque esta así esta con líos voy a demandar a la maestra de obroba 
+
+como que varios maestros de básica yela tiran fuera 
+
+vos la secretaria y varios maestros ya me están apoyando con que le sigan denuncio 
+
+y no creo que muchos me apoyen si es que la quieren fuera 
+
+pero si me están ayudando esta rara la cosa ahí 
+
+observa que crees que representa con los elementos que complementan en que momento le decían los otros 
+
+la primera guerra mundial 
+
+más simplifica perdón que sentimiento te transmite 
+
+odio 
+
+que opinas sobre las maneras de tecnología que se nos ayuda a que cultiva a partir de ese fallo de mentira 
+
+a 30 y los maestros a ver igual sí por qué más en este fondo para subir las pasarelas nos para de aquí para subir las de segundo parque ok muchachos les explico página 132 son el incisor página 134 los tres incisos página 136 los tres incisos y el tratado de Versalles les iba a poner la siguiente página pero dice que todos los acuerdos no más quiero el tratado de Versalles 
+
+está cogiendo dos páginas y le va a dar tareas 
+
+y dónde está el tratado de Versalles 
+
+pueden encontrar como en el libro o también pueden investigar por el internet pero los queremos en el cuaderno no? sí en el cuaderno 
+
+joder ya ya sácalo para actividades subitivas acá no hacemos eso es un poco heavy jajajaja jajajaja pero hay un poco de gente o sea se parecen las son hay 152 ¿cuántos repuestos te entregaste a Steam? ¿cuántos repuestos? ¿cuántos repuestos? estos le entregue dos y uno me dio uno que nunca me había dado que nunca que nunca me había dado pero ¿cuántas prácticas te entregaste? dos y mis exames o sea te entregaste dos prácticas le entregue dos prácticas porque una no me había sentido y la otra cuando no vine y me entregó entregarle dos prácticas desde ayer le entregue dos prácticas y me entregó la de cuenta y wait que es el estudiantal de la reporta de la universidad 
+
+ok ¿cuántos recuestas en el chat? aquí es 50 y el 50 es el punto 6 
+
+¿el punto 3 es el 5? es el 6 
+
+que pesido riquito de aquí 
+
+esto si ya es también peor 
+
+y el punto incluso A incluso A, B y A, B se llama A, B y los destructores de exámenes que pasan de aquí 
+
+¿no es que va a dar? A, B y A 
+
+¿hay que hacerse girar? es un bar 
+
+son de electrónica ¿verdad? si 
+
+¿donde queda el total de 6? 
+
+¿qué pasa? ¿qué pasa? 
+
+o sea, que es porque pasé con alemanes Es que no entiendo la indicación de que tiene 
+
+En la parte de las cintas de las sellas, no se pone que era y que pasó con los princesos de la luna Además no se pone que era Porque ese es el protagonista de la luna No hay que entender eso 
+
+¿Y el parco venda? Tomino, está en un evento 
+
+¿En dónde vende? ¿En una mescalilla? Presente 
+
+¿Alguien arrofregoso? ¿Qué tiene con esto? ¡También tiene que tomar virus! ¿Tras telos y aleles? ¡Qué feo! ¿No vengo? Eh, no, no se llaman 
+
+¿Tomero o mesguerra? ¿Cuál viento? Trabajando ¿A la torre Pallar? El activo es activo ¿A la torre Pallar, Tomino? ¡Para, para! ¡Para! 
+
+¿Quiénes son? 
+
+¿Quiénes son? ¿Tenemos a Sánchez? Presente ¿Qué va a dar a un lado? ¡Presente! 
+
+¿Coronado González? ¡Presente! 
+
+¡Ay, ya tengo miedo! ¿Por qué hay cuatro miedos estudiando sin hacer que hacer? Sí, ya mi chiquita está reprimida Ay, cambiarlo Un compañero la usó en la mañana y dijo ¡Ay, no hay más miedos como esto que estamos cayendo! Y de acá se le rincó... No, no, no, no No, no, no ¡No, no! ¡No, no! ¡No, no! ¡No, no! ¡No, no! ¡No, no! ¡No, no! ¡No, no! ¡No, no! ¡No, no! ¡No, no! ¡No, no! ¡No, no! ¡Torres García! ¡Pues por fin te moviste! 
+
+¡Pues mira, mira! ¡Ay, ya! ¡No, no, ya! ¡No, ya! ¡Puto! ¡Sabe que es el hip-hop! 
+
+¡Puedes verlo! 
+
+¡Vienes que le manches teín a ti de acá! ¡Máximo! 
+
+¡Ve, ve! ¡Ve! ¡Vale! ¡Ve! ¡Vale! ¡Ve! ¡Ve! ¡Ve! ¡Ve! ¡Ve! ¡Ve! ¡Ve! 
+
+¡Venga! ¡Vaya! ¡No! ¡No! ¡V nega! ¡Venga! ¡Venga! ¡No! ¡Pues ve, ve! ¡No! ¡Venga, банca! 
+
+sal focus salud salud 
+
+¿Te imaginas? Ah, lo que es esto. ¿Y lo que vas a arraquear? Lo que vas a arraquear es que... ¿Y tú qué arraqueas? Que te voy a apuntar mañana. ¿Y tú qué te vas a dar? Venga, por eso, que me vas a dar. ¡Mamá! 
+
+¿Y tú qué haces cuando tú no estás? ¿Y tú qué haces cuando tú no estás? ¿Por qué crees que es un laboratorio para cansar? ¿Vas en quinto semestre? ¿Y qué es el quinto semestre? Ah, pues es que... ¿Tienes oxidoscópio? Ah, no. ¿Qué tiene el oxidoscopio? ¿Dónde es laboratorio? 
+
+¿Al curio? ¿Tú también? Sí, yo quiero. ¿Es el que juega en la niña? Sí, es el que juega en la niña. 
+
+¿Por qué no me espalas? Pues vamos a pedir que nos busquemos. ¿Cómo? ¿Tú no te vas a dar? Sí. 
+
+No sé, yo como sé la hora. No, pero si no hay nada que ver con eso. 
+
+¡Mamá! ¿Se nos cae la respuesta a los ones que veí? No, no me cae nada. Todas. 
+
+Hay como perro que me den un cueste. 
+
+Y eso. Bueno, claro, como me dijas. ¡Ah! ¿Y el cueste con escudo? ¿Y el pedazo? ¿Y el mamá? ¡Ven, ven, ven! 
+
+¡Ven! 
+
+¡Ven! 
+
+¡Ven! 
+
+¿Cuántas vamos a cobrar desde el 5? A principios, una suma que le dicen que ya sumo sus años. ¿Y si es su suelto? No sé. ¿Quién más es usted? Sí, pero le invitamos a hacer otras actividades y una revista. ¿Vosotros? Ah, pues vais naciendo. Ajá, vais naciendo. El tema que ustedes quieran. Se pasa que ya conmigo tenemos la plataforma, que verán partes. Primero era escoger el tema, luego era hacerla y luego... Van a escoger el tema que ustedes quieran de historia y hacer una revista electronica con las imágenes. ¿Cuál es por qué? Tipo revista que tenga varias compañías. Los tres o cuatro está bien. Si quieren hablar, por ejemplo, suponete una revista de artículos que tiene un tema específico, no sé... ¿Van a ser como de la que ya no se tiene que estar en la primera reunión? Sí, exactamente. ¿Quién? ¿Quién es el que tengo tu compañía? Bueno... Gracias. 
+
+¿Quién? A ver... Acá está igual. ¿Quién? 
+
+Hay que poner el ingreso que está tarde. ¿Lo pregunta? ¿Dónde está? ¿Dónde está? ¿Dónde está? ¿Dónde está? ¿Dónde está? ¿Dónde está? A ver... 
+
+A ver... 
+
+¿Dónde está? 
+
+Que día es veinte, pero se va a hacer el primer módulo. 
+
+Maestro, las 134 ¿cuáles son? O sea, ya ya dices, pero ¿cuáles son? A ver, llegaron en seis. Más de un poco. 
+
+¿Cuántos son los dos con el re maestra? ¿Cuántos son los dos con el re maestra? ¿Cuántos son los dos con el re maestra? Mira. A ver, voy. No, no más uno. ¿Solo uno? Sí, es un serio para todas las personas. Las preguntas. ¿Ah? ¿Voy? Es bueno, sí. 
+
+A ver... 
+
+¿No lo tengo? No. 
+
+No lo tengo. 
+
+No lo tengo. 
+
+¿Qué? ¿Qué? ¿Solo uno? ¿Voy? 
+
+No lo tengo. No lo tengo. No lo tengo. ¿Ya? A ver. ¿Pero tú te has mirado por ahí? Sí, sí. ¿Pero tú? Sí. ¿Y tú te has visto? Sí, sí, no lo he visto, pero sí lo había visto. No. No lo he visto. ¿Y tú te has visto? ¿Y tú te has visto? No. No lo he visto. Y esto sí que se ve también la otra. La de los ellos, no de los demás. 
+
+Ok. No lo tengo. No lo tengo. No lo tengo. 
+
+Ah, ¿dónde estás? Tú de verdad sabes. Ok, no lo tengo. Ok. No lo tengo. No lo tengo. Ok. 
+
+No lo tengo. 
+
+¿Qué dices? ¿Dónde va? Ahí está 
+
+Uy ¿Tú vas? Por no ser aspecto legal No es aspecto legal 
+
+¿Quieres que te lo pago de mensaje? ¿Qué hay que hacer? Para Uy, ¿me pido boludo? No, me pido boludo No, no Ya, ya ¿Pero es mi casa? ¿Tenemos la de bolsé, ve? 
+
+¿En serio? Sí No, no No, no 
+
+No, no 
+
+¿Qué es eso? ¿Qué es eso? ¡Oh, qué boludo! 
+
+¿Qué es eso? ¿Qué es eso? Uy, uy Uy, no, no Ah No, no, no No, no Ah No, no 
+
+Uy ¡Pero es mi casa! 
+
+¿Pero es mi casa? Uy ¿Qué es eso? ¿Qué es eso? ¡Ah, sí, sí! 
+
+Uy Uy ¿Qué es eso? No, no ¿Qué es eso? ¿Qué es eso? Uy Uy ¿Qué? ¿Qué? ¿Qué? ¿Eso son tu correo? ¿No? Muy bien, eso es todo lo que más me da la sensación de que no. ¿Eh? ¿Cómo la hago con la correo? Pues nada, el correo, bueno, se dola, o nada. ¿Más o poco más? Por eso no puedo andar a un muro. A ver, a esa... 
+
+Ah, es un bien, un bien, ¿verdad? Sí. 
+
+No sé. 
+
+¿Qué haces? Me voy a pasar por allá. 
+
+¿Dónde está el ingres? 
+
+Sí. Sí. Gracias. Hoy es mi compañero chulista, lo que me dijo usted. ¿Qué? Ah, ¿ahú? Sí, le he dicho la... ya pronunció. Sí, ¿qué tiene? Es que es mi compañero hospitalero. Sí. No se me dieron nada así. Ah, es que se dudo. No, no, sí, es muy guapo. ¿Qué es lo que se lo manda? Se está dando el cerrado. Ah, sí. Es que salimos de la primera secundaria y... Y se quedó ahí. ¿Por qué? Porque él hizo que la tomó. No, porque no se... Yo tengo una novia. Pero es mi amiga Romás. Sí. ¿Ella es que va a estar en cuarto o en cuarto? En cuarto. ¿En cuarto? Ya. Pero, no me pienses que a veces está allá. Eso es conmigo. Bueno, faltó yo. Yo estoy bien, wey. Bienvenido. 
+
+Buen día. Adiós. 
+
+Voy yo, voy yo. Voy yo. 
+
+Hasta cuándo... Mi mano, tienes que ir. A este cuadro llevamos. 
+
+Atrás, por allá, salte de atrás. Sí, sí. 
+
+Dale, salí con la mano. Ahí está, ahí está. ¡Burgueso! Qué bonito centro. Mira, mira, mira. Es cierto. 
+
+Qué buena. Uy, ese fue de Tilly Puddle. 
+
+¿Esta es fácil? Voy yo. Dale, Javi. 
+
+Va, va, va. Voy yo, voy yo. Voy yo al centro. ¡Javi, que es esto! ¡Voy yo al centro! 
+
+Yo al centro, yo al centro. 
+
+No te molestamos, no. Vamos, vamos. 
+
+Yo, yo voy. Dale, dale. Ya lo saqué, ya lo saqué. ¡Trabajo! 
+
+¡Trabajo! ¡Trabajo! ¡No, no, no! ¡No, no, no! 
+
+¡Vamos! 
+
+No, ¿quién te piensa que yo soy la de ayer? 
+
+Si se me hace algo parecido a la lista de UBX, tío. Tienes un escudo, por favor. ¿Qué? 
+
+¡Trabajo! ¡Que eres raro! ¡Voy a la barca común! ¡Oye, yo voy teniendo el suelo! ¿Vamos? 
+
+¡Vamos! 
+
+Por aquí, ahora vamos a formar un pón. 
+
+¡Vamos! 
+
+¡Vamos! 
+
+¡Vamos! 
+
+¡Vamos! ¡Vamos! 
+
+¡Vamos! ¡Vamos! 
+
+¡Vamos! 
+
+¡Tenemos que pausar! ¿Qué? ¡Pausar! ¿Sigamos? Sí, sí. 
+
+Te di que tú ibas a tomar? ¿Qué? Que tú ibas a tomar Sí 
+
+Y tú te di el resto Sí 
+
+Sí Me gusta, me gusta 
+
+¿Vas a irme? Sí Sí Me gusta 
+
+Sí 
+
+Sí Si, si preguntas mí, si arroja todos A huevo Sí A ver, yo pongo un poco más Yo pongo un poco más de pelo Un poco más de pelo Ahí, un poco más de pelo 
+
+Y la sacamos de un poco más Nada, nada, así Mira que hay todo aquí ¿Cómo la de un poco más? ¿Tú estás aquí? Sí ¿Cómo que se va a liberar? ¿Cómo que se va a liberar? Cuando yo le pongo el sello, eso significa validar Ah, sí 
+
+No, no, no 
+
+No, no, no 
+
+¿Te acuerdas? 
+
+¿Te acuerdas de qué? 
+
+Sí Sí, sí Sí Sí, sí 
+
+¿Me compras este? Sí Sí 
+
+¿Me acuerdas de qué? De qué, de qué Y yo, ¿tú estás aquí? Sí 
+
+¿Te acuerdas de qué? De que me acuerdas 
+
+¿Tú estás aquí? Sí 
+
+Ah ¿Tú estás aquí? Sí 
+
+¿Me puede ir a un barco o a la desfondada? A mí sí. Ahí está ahí. Ahí está ahí. 
+
+No más tendremos la primera hora, es decir la desde este momento, 10.20 hasta las 11.10, ya que quieren mi ayuda, mi colaboración en la evaluación. ¿Qué es lo que le dieron? Hay dos de los de ese par. 
+
+No hay de aquí, ¿verdad? No hay. 
+
+Ya estamos empezando a leer. Aquí como se indica, las fórmulas 103 y 104 es solo de él. La 105 es leer y completar el Step 1. Acá en la 106 es completar el Step 2. Y ahí también inicia el audio, que se extiende hasta la 107. Escucharemos y completaremos la información con lo que hayamos escuchado. No lamento, pero si alguien no trae un libro, tendrá que retirarse. Todos con libro. Everybody with a book. Fantástico. 
+
+Van a hacer un poquito más de sellos, van a hacer siete por la razón de que mañana hay un compromiso sindical y la mayoría de los docentes no van a estar aquí. Lo más probable es que yo tampoco. ¿Maldonado? ¿Maldonado? ¿Maldonado? ¿Qué? Por eso le avanzamos un poquito más hoy. 
+
+Bueno, cuando él esté presente, que muestre su justifica. Lo único que se va a leer en voz alta es esto y eso lo leo yo. Lo demás es información de siete pacientes que esperan un trasplante. Ustedes lo leen pero en silencio. Señorita, ¿puede empalenar ya la puerta? Entonces empecemos. Yo leo esto. 
+
+¿Quién sigue hablando? Me entro a leo. ¿Pobre de escuchar? 
+
+No hay más complicaciones en el caso de la menor, Seohyun Kim. Una decisión debe ser realizada en 60 minutos antes de que el carbine se deteriorara y no sea más viable para trasplante. ¿Cómo pueden ver, hay siete pacientes aquí, lean la información de cada uno, la ficha de cada uno. En silencio y lo que sigue de ahí es esto. Complí, step one. 
+
+Step two. 
+
+Step three. 
+
+Step four. 
+
+Step five. Step six. Step seven. Step eight. Step nine. Step ten. Step ten. Step ten. Step ten. Mañana, les repito, casi no va a haber ningún docente, va a haber muy pocos. Entonces, este, genera la chance de no presentarse. Trejo Hernández. Iniguezarias. Peralta de la Rosa. Reyes Muñoz. Becerra Hinojosa. Victoria Lugo. Lorenzo Salvador. Bernabide Sandoval. Navarro Flores. Flores Ponce. Romero Medina. Castañeda Solís. López Gutiérrez. Baracas Flores. Juriel Cortés. Hildefonso Quintero. Tendadillo Martínez. Contreras Urillo. Castañeda Gonti. Mariana López Gutiérrez. Mariana López Gutiérrez. Mariana López Gutiérrez. Castañeda Gonti. Diagonaga Llamosas. Villalpando Meza. 
+
+Hernández Parrilla. 
+
+Anguiano Fregozo. Castellum Berriales. López Lua. Romero Becerra. Torre Payá. Trigo Sánchez. Guevara Obregado. Coronado González. Monetañu Pérez. Juan Carlos Pérez. Juan Carlos Pérez. Monetañu Caballero. Torres García. 
+
+Ok. Obierta el estado de... de este... de NP. Y usted sabrá si es una dimanita. No es por la prevención de que sí puede poner el estado de NP ahí. Y no lo coge yo. Ok. 
+
+Ya están contestando el step one. Bueno, vamos mostrando. Primero digamos lo que va en el step one. Number one, how many patients are in an extremely critical condition. Podemos decir all of them. Todos ellos. All seven. Los siete. Los siete. Number two, how many patients are female and male. Quien se sabe esa? Four female. Cuatro hombres. Cuatro mujeres. Three male. Tres hombres. Four female, three male. Number three, how many people are American citizens. Six. Six of them. One is naturalized. Four, how many people have... No, sorry. How many people are married. Just one, but also two of them are widowed. What's the meaning of widowed? Widows. How many people have children. Five of them. Six, how many people have minor children. Four of them. Vamos mostrando aquí. Y ustedes comparan. 
+
+Que sigue de ahí? Vamos ahí. Nueva instrucción. Ordering information. Using information from the patient's medical information cards. To order the patients on these scales. Scale number one. Put the patients in order of their age. From the youngest to the oldest. Del mas jovencito al mas viejo. Scale number two. Put the patients in order of the number of children they have. Desde el que no tiene hijos hasta quien tiene mas. Scale number three. Put the patients in order of the total number of economic dependents they have. Desde quien no tiene dependientes economicos hasta quien tiene mas. En unos momentos, desde el que no tiene hijos hasta quien tiene mas. Scale number two. Put the patients in order of the number of economic dependents they have. En unos momentos, mostramos. Step two. 
+
+Step three. 
+
+Step four. Step five. Step six. Step seven. Step eight. Step nine. Step ten. Step ten. Step ten. Diamos. honejamos. H ró "- 
+
+Scene transition. 
+
+¿Todo bien? Es que este... ¿Quiere tocarlo? Ya terminó. Ya terminó. Ya terminó. 
+
+Para el Step 2, no diré ni más. Solo mostraré y ustedes comparan, verifican o corrigen. Ahí están. Las tres escalas. 
+
+Entonces, vean un compadre. 
+
+Y ahí nos vamos a ir y dice... 
+
+En un momentito. 
+
+Yo voy y te voy a mostrar. Va a... Usted y yo ya estáis... ¿Nada? Ya, de la más que tengo. Voy a ir. A restaurar. 
+
+¿Tenéis todo? No. Oye, Camus. Va a llegar otra vez. ¿Qué las es? Estás eso el ray secretly. Asi que estás usted? 
+
+Más que pesca. diretamente. 
+
+Si te lo Riposa la pared. Y se lo flame de back, Y se le sale, ¡Vamos! 
+
+¡Pálmate, Raúl! ¡Eso es mi adecuación para ti! 
+
+¡Y ya te puedo denunciar a la policía! 
+
+¡Una camisa! ¡A ti también! ¡No está aquí! ¡No, no puede ser! ¡A ti también! 
+
+¡A mí! 
+
+¡A mí! ¿A mí se dice, Raúl? ¡A mí! ¿Ande? Voy a demandar a Raúl, porque ya se va a volver a hablar. ¡No, no! ¡Eso es mi adecuación para ti! ¿Cuál es tu adecuación para mí? ¡Más de año! ¿Y el agua? ¡Más de año! ¿No te hace daño, no? ¡Sí, va! ¿Y tú te la crees? ¡Más de año! ¿Pero por qué no me takeles el agua? 
+
+¡A mí! ¿Qué es lo que le gusta mas a la escuela? No, no lo sé ¿Qué es lo que le gusta mas a la escuela? No lo sé No lo sé ¿Qué es lo que le gusta mas a la escuela? No lo sé ¿Y qué como? Les voy a decir que no lo sé No, no, no lo sé Bueno, a ver ¿Por qué no te gustan los vestimientos? Sí me gustan los vestimientos Pero no como porque a mí me gusta comer en un lugar ¿En un lugar? Bueno, más en la escuela No Porque es algo así Es algo más que un único 
+
+¿Es que? ¿Es de macho? 
+
+No ¿Y el? 
+
+Kentucky Kentucky 
+
+Taco De barbacoa 
+
+¿Pablo? ¿Pablo? ¿Pablo? ¿Pablo? ¿Pablo? ¿Pablo? ¡Uy! Ya nada, nada Nada, nada Por sí me gusta nada Yo ya no te voy a dejar decir nada porque luego te vuelas como bien 
+
+Mira que a mí No sé si acabe de saber lo que tengo aquí en la mano Son como puntitos rojos, ¿lo ves? ¿Qué tiene? A ver, ah puntitos ¿qué? Como rojitos Sí Es por mi oxigenación 
+
+No me llega suficiente oxigenación Y esos son coágulos de sangre ¿Y sabes qué puede ser esto para la medicina? Ah, a mí también me pasa No sé Y ahí se me vuelven todas las piernas y no se han vellado Mira, güey Esa tenía Y aquí Ya se me está quitando ¿Pero qué es eso? ¿Es una persona? 
+
+¿Persuas? ¿Es así? 
+
+¿Y sabe qué significa persuasivo? Persuas en inglés ¿Qué es eso de persuasivo? Convincen Convincen Los pacientes cada uno habla Habla de su condición, de su sentir Y ponen un, mencionan un vocabulario persuasivo Ese lo podéis dejar su teléfono, mío amigo 
+
+Ese vocabulario lo vamos a identificar y lo vamos a ir escribiendo Al mismo tiempo vamos a identificar quién es el paciente que habla Ok, escucha a los 7 pacientes Hablando de su condición y describiendo por qué deberían recibir el tránsito de corazón Usa los registros médicos de cada paciente Para identificar quién habla y escribir sus nombres en los espacios relevantes debajo Para cada paciente, haz una nota del vocabulario persuasivo Y les dice que los pacientes que hablan en su voz Vamos escuchando a la primera persona 
+
+A ver si ese maldito olvido no toca 
+
+Trat 9 Número 1 Todos mis pobres niños tienen Me odio pensar lo que sucedería a ellos o cómo sufrieran sin mí No tienen a nadie más No quiero que el gobierno los separara Eso sería tortura para ellos Ya han sufrido mucha pobreza y vivir con casi nada de dinero no es fácil Imagina si no tenían a su mamá a la vista Número 2 Aunque no tengo familia, siento que tengo mucho que dar todavía en mi vida Quiero lograr mis objetivos y usar mis estudios para ayudar a evitar enfermedades Y sufrimiento por cientos o miles de personas Por favor, ayuden a que me terminen mi carrera de vida Para que pueda curar más enfermedades para otros Número 3 Sé que soy muy joven, pero creo que es por eso que tengo una oportunidad Tengo mucha potencial en toda mi vida Aún soy inocente y quiero crecir y vivir más en paz Número 4 Estoy todo el mundo con mis niños Ya han sufrimiento la devastación de usar mi mamá y mi esposa Los niños no pueden perder a su papá Es no es justo Creo que soy una persona extremadamente abuso para el gobierno y para el gobierno Las operaciones y misiones que llevamos Pueden detener a los terroristas y salvar vidas Los doctores hacen la decisión de salvar mi vida 
+
+Puedo continuar salvando la vida de otras personas Número 5 Esta enfermedad ya ha destruido a mi familia y ha tomado a mi papá No quiero más miembros de mi familia llorando por esta enfermedad Quiero que mi hijo pueda crecir con su papá Y ayudarlo a ir a sus difíciles años de adolescencia Tengo también trabajo en medicina Número 6 Si me encuentro con esta oportunidad, como pronto como me encuentre Puedo continuar salvando vidas de otras personas Número 6 Puedo pensar en mi hija. No puedo dejarla ahora Sería tan traumático para ella Ustedes creen que mi pobre esposo es simplemente asustado por la idea de perderme Es tan injusto. Mi familia me necesita Número 7 Solo porque mis hijos no están más de dos años No significa que sufren menos Ellos necesitan a su madre, como nadie más Aún tengo tanta energía, ideas y sentimientos para volver al mundo A mi familia Puedo ayudar a los opresos y a los discreditos Mi vida puede dar esperanza y evitando a otros 
+
+Número 9 1 Yo tengo todos mis hijos pobres Me odio pensar en lo que sucedería a ellos O en lo que sufrirían sin mí No tienen a nadie más No quiero que el gobierno los separara Eso sería tortura para ellos Ya han sufrido tanta pobreza Y vivir con casi nada de dinero no es fácil Justa imagina si no tenían a su madre a la vista de ellos Número 1 ¿Quién fue el número 1? María Sánchez 
+
+Esta persona dice, pues referencia a sus hijos 14, ¿no? Cuánto les sufrirían No tienen a nadie más El gobierno los separará Sería tortura Ellos vivían en pobreza Con casi nada de dinero ¿Ok? ¿Qué sería si no tuvieran a su madre? Es lo que está expresando Segunda persona para escuchar 
+
+¿Número 2? 
+
+La escuchería de Helen Fongrow 
+
+Aquí la tenemos también Y subrayado está el persuasivo vocabulary No es mucho, pueden pasarlo todo 
+
+Tercera persona Número 3 
+
+Número 4 Ok, ok Número 3 fue Seo Joon Kim Y aquí está el morrillo His persuasivo vocabulary 
+
+His main argument is that he says he's really young And because of that he deserves all the chance Número 4 
+
+La persona número 4 es Omar Tam His name and persuasive vocabulary he uses 
+
+Dice que ya perdieron a su mamá y sería fatal que lo perdieran a él también 
+
+Persona número 5 Número 5 Número 6 Número 7 
+
+La persona número 5 es Matthew Corbison Y aquí tenemos su persuasivo vocabulary La enfermedad ya se llevó a su padre No quiere ver a más familiares sufriendo por ello 
+
+Ok, él también es doctor y quiere continuar haciendo su labor de salvar la vida de muchas personas Persona número 6 Número 6 Número 7 
+
+Número 6 
+
+Número 7 
+
+Persona número 7 Just because my children are older now doesn't mean they would suffer less They need their mother ¿Qué hay en el teléfono? ¿Qué hay ahí en el teléfono? Ah, es que el matuceso es un profesor ¿Cuál profesor? Alguien electrónica ¿Y qué dice? Que no hable de los chico A toda madre continuemos y terminemos Véalo más tarde 
+
+Esta persona es Elisa Woodford Completen todo y cáiganle para acá por sus siete señores 
+
+¡Ey! ¡Ese es el tuve vacina! ¡Sí! ¡Pues vamos aquí! ¡Vamos! ¡Para siempre y ahora! ¡Nada! ¡Ey! ¡Ey! ¡Ay, carajo! ¡No! ¡No! ¡Ey! ¡No te digas! ¡No! ¡No! ¡No! ¡No! ¡No! ¡No! ¡No! ¡No! ¡No! ¡No! Este es una gran Calma ¿Vçon? Esa es su vestido El problema es que está... Está muy mal. ¿Es malo? No vale el discurrentes. No vale el discurrentes. No vale el discurrentes. ¿Qué fue eso? No es malo. No es malo. No es malo. No es malo. No es malo. No es malo. No es malo. No es malo. 
+
+No es malo. 
+
+No es malo. 
+
+Vamos a hacer música ¿Por qué? Porque es la hora ¿Mante? Creo que en el último vamos a hacer Carto tres Una, dos, tres Una, dos, tres Y ya está Está re, está re Ah, sí Aquí está Tengo una cibatea en mi bote ¿Tienes una? ¿Tienes una? ¿Tienes una cibatea más o...? Menos Tiene telam ¿Puedo decir qué? Tengo ma UNV Tengo targeted Forever Tengo un V Alright ¿YA HAY Kosphate? 
+
+No me diga 
+
+Ahí va 4, 5, 6 1, 7 Ahí va la parte Ajo luego 
+
+Tu debes ir a demandar la mesa y me acuerdas 
+
+¿Basta con la de arriba? Sí, con la de arriba No sé que me va a dar ¿A que va a ir? ¿Este no? Bueno, es coordinación A la de una queja 
+
+No me da por aquí 
+
+No me da por aquí 
+
+Hola Yo sé que está todo suco Pero no me da por aquí No me da por aquí No me da por aquí Pero no me da por aquí Sí, sí No me da por aquí Me agarra un poco No me da por aquí No me da por aquí 
+
+Espera, espera, espera 
+
+Sientase Sí 
+
+No 
+
+No sé si es para cuando es la dormina No sé si es para cuando es la dormina Y debes de tener registro 
+
+Ahí tiene un plomado 
+
+Mira, oye 
+
+Mira, oye, se cae Ahí me lo va 
+
+Ahí No me lo voy a decir 
+
+No me lo voy a decir A va A va y cae 
+
+No me lo voy a decir A va y cae Gracias No me lo voy a decir A va y cae Sí C dear 
+
+Dong 
+
+Ay 
+
+¿Dónde estás yo? ś Governo 
+
+¿Qué haces? ¿Qué haces? Dígame ahora sí Ah, pues tenés la secretaria que viniera con usted para discutir sobre mi situación Sí, fíjate que sí me explicó tu situación Yo la he estado viendo ya con las autoridades para ver si ellos nos ayudan por esa... por esa la justificación que eres así, casi Entonces no hemos dado respuesta Lo que queremos tú, ¿cómo vas? ¿Cómo... O sea, tú cómo vas académicamente con cada uno de ellas? Con física... 
+
+Diría yo que bien, tú ya la puedes salvar Matemáticas, no sé, ya la probé ¿No has faltado? Ninguna clase, si es que falto, tenga justificada porque tengo citas médicas Bueno, mira, va a haber una semana de recogilación Va a haber tres días de recogilación ¿Con qué? ¿Comples tú el 60% de la extensión? Les van a pedir ciertas cosas a lo mejor hacer exámenes, todas las visualizaciones entregar algunas actividades No sé, depende de cada una de las academias Ahí es donde nos tienen que ayudar pues a ver si ponen la prueba si no te dan la opción de una regularización Regularización es como el extraordinario, ¿sabes? Pero siento que en ese trayecto entre la recuperación y la regularización ahí es donde te vas a... a ver, a ver Ahí es donde te vas a... te va a quedar bien pues para poder se regularizar y poder seguir aprobando y por su bien el VN, ¿no? ¿Tres materias arrastradas? Ya, en el momento Entonces no creo que haya ningún problema Lo más con que no me falte si tengas el cumplimiento del porcentaje que eso es lo que acaba de salir hace unos días Aquí te manejan Te debes de tener con un 60% para tener derecho a esa recuperación Entonces, y ahí es donde se van a abrir los parciales para que hagan ellos las... las evaluaciones de lo que a lo mejor te ha ido mal a ti si recuastas los parciales y si no no, ¿qué hacen? Es que prácticamente que lo provee todo No pasa nada, entonces ahí es donde ellos te van a decir que lo que tienes que hacer Es como un extraordinario adelantado, ¿sí, mi espelco? Entonces te van a ir para que te vayan se preparan No te vayas preparando, no más no dejes de ir 
+
+Mientras a ver qué solución tenemos para que... Y para... Comprender algunos temas ¿Quieres que tampoco puedo... Sí puedo buscar, pero es que me cuesta mucho trabajo poder con las horas que tengo que ya son bien llenas las horas de quinto y las distancias que tengo que hacer pedir asesorías Y te voy a decir No te puedes quedar aquí aquí mismo podemos mandarte a la casa por días, como dos y media 
+
+Es que ayer es otro caso Como tengo que pedir cada ruta duro a mi casa como una hora luego que tengo que hacer las prácticas y los cortes 
+
+Se me cuenta la carrera y luego se me cuenta si es que pido asesorías sería que darme, pero también se me dificulta con lo de las tareas que tengo que hacer de otras cosas 
+
+Y yo me pido las cosas Y... 
+
+Es que si va a estar complicada tu situación Pero bueno, también no te quiero cortar las alas, no de que sigas avanzando ¿Qué hora, Dios? Entonces tú tienes disponibles, no sé, ¿qué tú llegas a hacer esta hora? Los lunes tengo como tres horas disponibles Pero... Estoy casi siempre en el eje para poder descansar que es mi carrera Y me quedo ahí sentado haciendo tarea o descansando porque mayormente siempre estoy sin cansar de ya votar ¿Qué es lo que siempre me está afectando la matemática? Bueno, ya ¿Cuáles de qué nivel es? De quinto semestre de matemática Ah, de puro matemática, bueno, sí, puro matemática Que es lo que me está afectando bastante Es como si en ese pasado la maestra de matemáticas no me dio clases en sí Ah... No sé bien el nombre, pero daba clases en ingeniería, tocaban clases en el edificio L Y creo que me sé bien el nombre 
+
+Creo que fue lunes un día que daba clases aquí en esa sala, en el que está aquí En el clas de matemática Marisol No Ganda, la calcún, Marina No, ella es la que me da ahorita, Marina Ok Es que no quiero derivar pero no, no lo puedo decir 
+
+¿Qué quinto es? Ahorita es quinto, sí Bueno, yo he oído que la maestra me dejó las actividades por medio de columnas de mi canal Me mandaba videos, pero a mí siempre se me ha facilitado mucho más que me expliquen así como maestro es esencial, por si tengo dudas y todo eso Las actividades las obvía, pero sí comprensía, cansé de comprender pero se me ha dificultado se me está dificultando realmente bastante porque la maestra no explica nada solo nos deja los ejercicios y ya y si eso explica, solo se centra mucho en los alumnos que tienen buen promedio que es esta la maestra logró 
+
+Estoy viendo qué puedo hacer 
+
+¿En qué salón estás de lefe? Es que son varios se llama lekezeguro lekezeguro, se lee lekekun 
+
+Es una idea de sistemas electrónicos es el primer piso subir a las escaleras Es que para ver a ver qué maestro te puede ayudar y llegar ya a darte y a hacer clases y un giro 
+
+Cuando iba a unas psicólogas por cuestiones de puni me prestaban el salón de salas de juntas de ahí en mi carrera hay un salón al lado de coordinación del pomiador que se llama sala de juntas me lo prestaban para sistemas electrónicos y telecomunicaciones 
+
+¿Dónde está el teléfono? 33 1559 3597 ¿Tu nombre es? Ángel Ángel Ángel ¿Qué te parece? Me gusta Me gusta Me gusta Me gusta Me gusta Me gusta 
+
+Ángel dije me hablar con mi maestra si a ver si a mí te loca ¿Cómo wyn? Máximo mañana Mañana no voy a No pero para nosotros ya empezar y que te vayan preparando después para la reparación y que días serían? 14, 15, 16 y 19 ah, tenias como tipo ordinario si ahorita en dos semanas mas les van a dar sus calificaciones y ya ustedes tienen que solicitar su reparación y ya por eso quiero ver con ellos que ya se los vayan pidiendo para que los van a poner a hacer o algo para mas o menos a base de eso tu ya empieces a prepararte pues si, por supuesto andele pues con mucha suerte y nos aquí estamos ayudando le agradecemos pero le beneficia muchísimo para sus estudios con cuidado gracias gracias seguramente 
+
+gracias 

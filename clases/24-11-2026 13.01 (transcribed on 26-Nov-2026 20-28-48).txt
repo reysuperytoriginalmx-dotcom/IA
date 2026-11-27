@@ -1,0 +1,227 @@
+Como es el Bien, y esto. mira, de montón la Zú Otherwise. ¿Tenéis hoy? Voy a decirle saludos porque no es todo muy importante ¿Oye, lo de esa, quién hace por aquí? La de Raquel O echaros saludos a la gente Hey Echaros saludos a la gente ¿Qué es eso? No, es el Ronaldo ¿Cuánto Ronaldo sobra aquí? No, es el cabrón ¿El cabrón de Cero? ¿Y cuál es su cabrón? A mí, presentame el cabrón A ver, a ver, a ver ¿Ves lo del cabrón? Ah, voy a usar el quién ¿El de Cayo? ¿Y el de la Prueba? ¿Cómo lo puedes decir? Oye, ándale, ándale ¡Cómo lo puedes decir! ¿No está el Félix? ¡Mirálo! 
+
+A ver, a ver, ya, cómo está? ¿De qué? ¿De qué la miró? Ahí está Eso es, ¿de qué? ¿De qué la miró? De la de la Prueba ¿De la de la Prueba? De la de la Prueba De la de la Prueba ¿De la de la Prueba? ¡No! ¡Ay, no te estoy teniendo! Ok, bueno Bueno Vamos arrancando Decía, decía que Los circuitos aritméticos son una configuración especial de los circuitos uninacionales Donde los circuitos aritméticos hasta ahorita En cierta medida las funciones que hacemos son funciones lógicas ¿Qué una pagó? Sí ¿Qué? ¿Qué es lo que vamos a hacer? ¿Voy a volar? Espera ¿Qué? ¿Qué? ¿Qué? ¿Qué? ¿Ay? ¿Qué? Sí Entonces bueno Aquí, ahora vamos a hacer las operaciones Se puede que desde el principio vimos que lo que nosotros teníamos eran O bueno, empezamos a ver este mando de numeración porque decimos que Todo lo que trabaja nuestra computadora Pero no nada más nuestra computadora Nuestro sitio Alexa 
+
+La electrónica de nuestros electrodomésticos Nuestro teléfono celular Son números Podremos hablarle a Alexa o a Siri que nos entiendan Pero obviamente todo lo que trabaja son números Entonces las funciones que nosotros cogeron con los números Pues algunas son lógicas Pero otras son aritméticas Y es importante poder hacer eso Una parte muy importante de una computadora y de todo lo derivado de las computadoras Es que puedan hacer operaciones rápidamente Para eso necesitan una unidad alinética y lógica que van a ver en el siguiente semestre En el sistema digital Entonces bueno, vamos a empezar con las funciones básicas que serían Sumar, restar, multiplicación y división con números limarios Que básicamente son lo que parecías a las operaciones que ya teníamos en base 10 
+
+A diferencia, bueno, recordar que ya hicimos operaciones sumar, restar, multiplicación y división En base 2, en base 8, en base 16 Principalmente en base 2 y en base 16 Pero las hicimos a mano Ahora vamos a hacer la electrónica que haga esas operaciones por los ojos 
+
+the The ¿Tienes un video de esto? Voy a hacer un video 
+
+Para descansar Muy bien, entonces vamos empezando con la operación, bueno, vamos empezando con la suma 
+
+y básicamente lo que hace un sumador es un circuito que nos permite realizar la suma de dos números binarios de n cantidad de bits 
+
+recordar que esta n cantidad de bits es una cierta palabra, cada sistema tiene su longitud de palabra diferente ahora el lector y el demonstrator usaban palabras de dos bits, por ejemplo, para el sumador y el resultado vamos a usar palabras de tres bits porque es la capacidad que nos tiene nuestro gado entonces bueno algo muy importante que debemos tomar en cuenta, por eso desde el principio yo no me gustaba decirles que es una suma o es una multiplicación cuando veamos que funciona la lógica yo les decía es una a o es una o incluso no me encanta el hecho de las sumas de productos y productos de sumas porque hace ver como que la o y las sumas son iguales básicamente y realmente no es así 
+
+entonces lo que conocemos bueno es que ese es un estado lógico o sea, lo lógico es lo de la o si, exacto, una sería el otro sería el mismo 
+
+ok que lo que quiero es que libran como los monitores para que no se corren entonces, decíamos, por ejemplo en la base 10 que es la que conocemos nosotros si yo digo 1 más 2 es 3 pero esta función si lo vemos aquí ya en el layer sería 1, sería 0,1 y 2, sería 1,0 lo sumamos y 1 más 0,1 0 más 1 pero que pasa si yo sumo 2 más 2 2 más 2 yo sé en base 10 que 2 más 2 es 4 pero aquí si hacemos la suma binaria sería 0 más 0 es 0,1 más 1 0 y llevamos 1 se puede decir que llevamos el nombre correcto de ese que llevamos es acarreo o cari el infece entonces 1 más 1 sería 0 y llevamos 1 por eso les decía que es diferente la suma de la función lógica or y entonces básicamente en general cuando nosotros hacemos sumas si usamos la suma en cualquier base no tiene que ser base 2 puede ser base 8 puede ser base 10 puede ser base 16 o cualquier otra base simplemente lo que vamos a hacer es tomarlos sumados sumarlos si la cantidad excede en mi base entonces llevo 1 acarreo o sea si yo digo ah 9 más 5 son 14 son 4 y llevo 1 entonces ya ese que llevo digo ah que acá tengo 1 y acá tengo no sé 6 y 2 y 5 entonces 1 más 6 7 más 5 12 2 esa es la función de la acarreo en base 10 aquí hacemos exactamente lo mismo base 2 la diferencia está en que muy fácilmente nosotros podremos sobrepasar la base aquí cuando lo hacemos en base 10 ya si se acuerdan bueno en algún tiempo yo trabajé vendiendo medicinas cuando estaba tecnológico atendía a Natalia atendía a una farmacia y entonces para hacer las cuentas yo agarraba los precios de todos los medicamentos y los iba sumando y no eran nada más los columnas eran los primeros columnas y los hacía a mano entonces bueno total y ahí como a la base 10 ya podemos decir ah bueno ya se tengo 2 en base 9 ya llevo 2 y así no voy sumando y voy aumentando las que llevo para este acarreo en el caso de la base 2 pues solamente el acarreo puede ser del 1 en la base 10 puede ser desde el 1 hasta el 9 en la base 8 puede ser desde el 1 hasta el 7 y así no en la 16 puede ser desde el 1 a la 15 muy bien 
+
+y ya decíamos pues se hace por posiciones igual que en el sistema medicinal ojo esta es como la forma digamos occidental de hacer las operaciones nosotros iniciamos siempre del menos significativo al más significativo de cómo está acarreando no sé si les pude escuchar que hay un de hecho es como un movimiento matemático pero exclusivo para niños que se llama aloha que es un sistema en el que se hacen ya matemáticas a estilo oriental principalmente japonés donde para hacer las sumas en lugar de iniciar del menos significativo al más significativo inician al revés pero para entrar a este proyecto aloha para entrar como alumnos al revés aloha tienen que iniciar desde niños creo que la edad más alta como para empezar son 9 o 10 años o sea ya de más de 10 años ya no pueden empezar el programa si pueden seguir de más de 10 años dentro del programa pero siempre y cuando ya han iniciado el programa pero bueno, de fin siempre vamos a iniciar del menos significativo a ser más significativo ok 
+
+bueno antes de seguir decíamos que va a ser diferente la suma que la or ahora algunos autores que digan que es la suma en México y la suma lógica a mi no me encanta llamar de suma lógica la or yo prefiero que sea or entonces si yo tengo 0,1 en una or 0,0 en una or 0,0 en una suma 0,0 si yo tengo 1,0 en la or me da 1 en la suma me da 1 si yo tengo 0,1 en la or me da 1 y en la suma me da 1 donde esta la diferencia la diferencia es cuando yo tengo 1,1 cuando yo tengo 1,1 en la or me da 1 en la suma me da 0 y lleva una carrera si esa es la diferencia entre suma y or o sea lógico a aritmético si ok que es un medio sumador 
+
+un medio sumador es un circuito en el que nosotros vamos a poner dos sumandos dos operadores, se llaman sumandos porque la aparación es la suma entonces dos operadores y el resultado va a ser la suma pero también si excedió la base debo de tener una carrera entonces es un circuito se lo podemos ver como si fuera un cuadro así un bloque donde yo voy a tener dos entradas que son a y b y voy a tener una salida que se llama suma y otra salida que se llama a carrera esta seria la tabla de verdad aqui bueno estan separadas pero basicamente estas dos son las entradas estas dos serian las salidas 
+
+pues ya decíamos 0 0 me da 0, 0 1 me da 1 1 0 me da 1, 1 1 me da 0 y el acarreo seria si me da 0 mas 0 0, 0 mas 1 0, 1 mas 0 0, y 1 mas 1 1 acarreo solamente voy a tener para tener 1 mas 1 
+
+y el acarreo igual ya lo hemos platicado igual esta esta presentacion ya esta en internet desde hace tiempo si la segunda va a revisar esta ya esta ahi desde hace poco ok entonces que va a ser el sumador, pues el sumador va a ser un bloque donde yo voy a tener dos entradas con los operandos que son a y b y dos salidas que seria la suma y el carrera 
+
+para representar o indicar que se esta haciendo una suma se puede en matemáticas se utiliza la s de guerra que es la sigma entonces se utiliza este simbolo que es una sigma mayuscula tambien hay una sigma minúscula que es como una una simbolo asi con una bolita con copeta ok bueno entonces para indicar que es un medio sumador vamos a usar la misma que caracteriza como esta examen que caracteriza un medio sumador, dos entradas, dos salidas 
+
+ponse el examen porque nada mas queda esta semana y la que sigue no si por eso es quien me urge que terminemos de dar esta teoría para esta practica hacerla la proxima semana y ya que quede en la ultima semana el problema principal es que el viernes, el ultimo viernes que ya esta ocupado entonces a lo mejor se puede que no lo recuerdo nada no mas que ya recuerdo que ahora se puede que fueron de otra generacion pero osea que hicimos el mismo dia los dos exámenes el diagnostico de salida y el teorico lo que pudiamos hacer es en la ultima semana hacer el lunes el diagnostico de salida que recibimos voy a ver si esta disponible este laboratorio para hacerlo este o si esta disponible el 116 que nos toca la a las 20 no de hecho, aha, el de Toca Amarizcan voy a gestionar con él a ver si igual antes de usted tenemos una hora libre y después de usted tenemos dos horas libre si esta libre en ese espacio lo que pasa es que antes de antes de usted de que tuviera un concepto 
+
+el problema es que ellos son 6 y ustedes son 15 ya son 21 porque tambien por esas presiones se hacen una tiempo profe, tengo una duda porque esta representado como fracción en el medio de no antes ahora si que es como para distinguir para distinguir no es realmente que haga la mitad de la suma sino que es como para distinguir entre un medio sumador y un sumador completo ahorita vamos a ver que hace sumador esta practica esta dificil si la entiendes realmente no de hecho realmente las practicas no son difíciles es simplemente entender lo que estamos haciendo y son prácticas sencillas entonces el medio sumador que separa la suma de la carrera imagina que el sumador completo ya era todo cuando era en la carrera sería 
+
+esto es un medio sumador tengo dos entradas la suma y el cambio esto es un sumador completo tengo dos entradas un cambio de entrada la suma y un cambio de salida 
+
+o sea en el medio sumador tengo dos entradas, dos salidas en el sumador completo tengo tres entradas y dos salidas ese uno es el otro 
+
+estamos aquí entonces cuales serían las ecuaciones de nuestra de nuestro diagrama fíjense ustedes aquí cuales serían que tabla de verdad equivale a la suma que tabla de verdad equivale a la suma exacto la suma es A exor B 
+
+que A exor B A A y B A exor B porque nos da un uno con la expresión A A exor B A exor B y esta cual es A A y B y estas son las ecuaciones de el medio sumador si si entendieron todos siempre te vamos a ver que vamos a ver en las salidas que esta tabla de verdad va entonces tu vas a poner tus manos y vas a ver si pones 0 0 pues vas a ver 0 0 si pones 0 1 vas a ver 1 en suma 0 en cambio si pones 0 1 0 vas a ver 1 en suma 0 en cambio y si pones 1 1 0 en suma 1 en cambio y porque estan separados 
+
+porque son solo separados lo que pasa es que cuando los juntemos que los juntamos uno después del otro el cari va a ser el cari de salida de uno va a ser el cari de entrada de dos por eso estan separados de hecho deben estar separados y el otro y el cari porque era osea ahi para que es como nada mas para el resultado ah lo que nos va a marcar es un acarreo cuando se suma en uno mas uno va a dar un acarreo cualquiera otra suma no va a dar acarreo claro que decimos que es cuando excede la unidad 
+
+entonces seria nuestro diagrama de un medio sumador 
+
+asi 
+
+el brazo es eso? o para el medio sumador? ahora falta el sumador completo es el nombre el nombre 
+
+ahora lo que pasa es que en el sumador concreto vamos a tener tres entradas y dos salidas hay que ver que combinaciones nos dan cerros y unos 
+
+entonces ya en nuestro circuito si pero ya en por ejemplo en tu computadora pues ya son bits que en uno o de cero que van a servirte para determinar 
+
+incrementar una direccion simplemente sumar entre dos números tengo este y este cual es el resultado de la suma de unidad 
+
+entonces ahora vamos con el sumador completo 
+
+entonces el sumador completo tiene tres entradas que serian los dos sumandos aire y un carri de entrada 
+
+y para la salida vamos a tener dos salidas aqui las rajitas estan mejor pero basicamente seria estas mis entradas con un carri de entrada 
+
+y estas dos serian mis salidas 
+
+entonces aqui seria 0 mas 0 0 mas 0 y no llevamos carri 0 mas 0 0 mas 1 1 de suma y no llevamos carri 0 mas 1 1 mas 0 1 y no llevamos carri 0 mas 1 1 mas 1 0 y llevamos carri esta es carri 
+
+esta es carri luego 1 mas 0 1 mas 0 1 y no llevamos carri 1 mas 0 1 mas 1 0 y llevamos 1 1 mas 1 0 y llevamos 1 mas 0 0 y llevamos 1 
+
+1 mas 1 1 mas 1 1 y llevamos 1 si se entendio eso? no ok es como cuando hacemos las sumas nomas que hablamos y tener 3 lits si lo vieramos ahora si lo vieramos como lo mas correcto porque seria como traducir de ingles a español cuando estamos conversando si yo tengo 3 mas 1 4 
+
+seria 1 y llevo 1 
+
+1 mas 1 2 mas 1 3 que seria 1,1 ese que significa ahí? ese es la suma el resultado de la suma ese seria el carri de entrada el carri de entrada el que acarreas de antes ah lo estamos acarreando de una anterior si ese es el caso en el que vieron carri en todas las entradas como? mira, tambien empezamos en ceros 0,0,0,0 no te quedare con el cero carri de entrada es el carri son todas las combinaciones 0,0,0 este es un 3 cintrado si tomas las combinaciones es 1 0,0,0,0 me dan 0 y 0 0,0,1,1 me dan 1 y 0 
+
+porque mi suma seria 1 si lo diciamos el decimal seria 0,0,0,1,1 ese es mi resultado de la suma es 1 y lo llevo al carri porque no paso a 2 el co solamente esta indicando si acarreo o no si me pase si pase de 2 si tengo 2 o mas se prende el carri si tengo 1, no prende el carri si tengo 0, tampoco prende el carri y porque ese 0,0,1,0,1,0,1 0,1,0,1,0,1 ah porque es la tabla de verdad recuerdas? el menos significativo es 0,1,0,1,0,1,0,1 el que sigue es 0,0,1,1 0,0,1,1 y el que sigue seria 0,0,0,0,1,1,1 es por la tabla de verdad la secuencia de la tabla de verdad si lo vemos numéricamente seria 0,1,2,3,4,5,6,7 entonces aqui lo que me dice es que si yo tengo a0 y b0 cuando yo haga la suma aqui me va a dar mi suma a0 y mi carri lo voy a poner con números para que se vea mi carri 0 pero este carri 0 lo voy a sumar a1 y b1 y entonces esto me va a dar mi resultado de mi suma a1 y mi carri 1 
+
+y eso se lo voy a sumar a2 y b2 cuantos voy a hacer depende de mi longitud de palabra si mi longitud es de 3, seria 3 si mi longitud es de 4, seria 4 
+
+entonces esto me va a dar ese 2 y carri 2 
+
+si se puede poner en escalada de hecho esto se esta en escalada si osea esto lo puedes poner a la entrada de otro y al otro se esta escalando de hecho normalmente se hacen modulitos de 1 luego de 4 luego de 8 de 16, 32 y se van como creciendo ya vas escalando el problema es que ya cuando hacemos una electronica para que llegue este carri tuvo que hacerse esta operacion y despues esta operacion y despues esta operacion si acuerdan en las operaciones hay un tipo de propagacion en la electronica si lo vemos como teorico ideal seria asi no habia problema pero si lo vemos real cada etapa y luego un tiempo de propagacion, entonces para obtener este carri tengo que tener 3 hasta 4 tipos de propagacion que tendria ese carri mientras mas largo sea mi palabra en la escalada va a ser mas lento mi video y si lo sumamos al carri que pasa? osea te va a dar puedes que te den 1, puedes que te den 0 pero de que te va a dar una duda porque estan puestos asi como la tabla de verdad no, no, es que es una tabla de verdad son 3 entradas, 2 salidas donde estan las? esto de aqui serian las entradas asi 0 0 0 0 0 pero porque? no mas porque eso 
+
+no, acuerdan esta es una de las formas de definir un ciclo teologico son 5 su descripcion verbal su tabla de verdad su ecuacion su diagrama de concuerzas y su sincronizacion son las 5 formas que se ponemos nosotros representando un ciclo teologico y esta es una de ellas pero bien, para las antes de este sumador tenia como medio sumador para que era este, ya carreo y despues como se puede poner de hecho si lo vemos aqui este seria medio sumador luego seria un sumador completo sumador completo pero por ejemplo si aib es un 0 el medio sumador es un 0 0 y el mi duda es las posibilidades de aib se pueden usar las mismas que el b sumador no, cada posicion por eso le puse el numero de frente cada posicion es una cada de frente 
+
+si se lo utiliza no, no se puede utilizar lo que pasa es que acuérdense que no es un ciclo para una operacion es un ciclo para todas las operaciones que usas entonces esto tiene que quedar como la diagrama tiene que quedar fija en donde se entrega el resultado no depende de lo que nosotros la limitemos, siempre va a ser la misma operacion entonces para ver como tablas de verdad para cada parte no, realmente no nada mas seria la del medio sumador y la del sumador completo, porque aqui ya tenemos otro sumador completo y que hacemos simplemente hacemos la diagrama y luego la salida una salida de esta a la que yo voy a ver un resultado y la otra seria el cable de salida de este es la entrada de este como depende de luego seria como si lo dejamos fuera y luego la gente la puede hacer si lo dejamos si porque las entradas por ejemplo tengo dos un medio sumador como este y luego otro de repente son dos el último sumador de repente se aplica por eso que comentaba del tipo porque el resultado de este no va a ser confiable hasta que pase este tiempo y ese tiempo no se va a recobrar el tiempo vamos a ver que hay metodos que se llama carrieta de cilvados que se hacen en esas horas de la pasada que se hacen en esas horas de la pasada ahi esta es la tabla de verdad del sumador completo ahi esta es la tabla de verdad del sumador completo 
+
+es si porque como aqui yo lo tengo en esta parte yo no tengo un carrieta de entrada osea que yo soy medio sumador pero todas las demás ya tengo un carrieta de entrada entonces es un sumador completo 
+
+acuérdense de esto porque esto lo vamos a ver cuando vamos al multiplicador vamos a usar estas ecuaciones 
+
+no, realmente son dos sumados no se como se llaman los sumados importantes vamos a ver cuando hagamos sumado de esta orquesta que será como el sumado principal el sumado de los sumados a fundar pero por lo que como lo vamos a usar pero por lo que no nos compliquemos la existencia que no es realmente el sumador pero obviamente pues podemos decir que son iguales ahi es como, tiene como el mismo peso en la suma 
+
+el diagrama o el bloquecito que representaría un instituto logito sería este un cuadro donde iba a tener 3 entradas 2 salidas y el simbolo sigma mayuscula para explicar que es una suma se acuerdan cuando vieron 4 empezaron a ver los conceptos de la sumatoria el tablón a tablón las matemáticas no, no era un tablón no, excepto eso no, no hicimos limites excepto sumatorias de hecho es, bueno no sé si lo estes viendo ahorita porque es como esa parte de las sumatorias es como la el uso de la partida para llegar a la integral si, como en todo el maestro lo asuma del lema de que de esas se pasó a la integral de la suma no, no es así se usa el mismo signo ok hay que obtener las ocasiones de 
+
+estas 
+
+estos circuitos aquí que puedo hacer bueno básicamente sería 
+
+una de 2 o hacer mapas de carnaval o sacar los términos de ellas y de los min términos simplificados con ángel o radimundo o sea aquí por ejemplo a mi me enseñaron ahora platicando porque estamos viendo en la misma materia a mi me enseñaron los mapas de carnaval y yo o sea todos, todos me enseñaban los mapas de carnaval y entonces el maestro que le dio digitales a todas las casas prefería los min términos y ángel o radimundo a mi se me hace más yo soy como más gráfico, más visual entonces se me hace más fácil los mapas de carnaval que es a ver yo los veo y va este lo voy a golpear aquí y hago este lazo y este lazo y ya simplifico pero aquí como que es más como de escribir y entonces se le hace más fácil de los min términos usando ángel o radimundo simplificarlos entonces ahora sí que ya lo que ustedes, como ustedes quieran si usáramos los min términos 
+
+serían por ejemplo para la suma 
+
+¿cuáles serían los min términos de la suma? ¿se acuerdan? los min términos son los que me dan uno serían las entradas si están en cero serían legadas los min términos serían legadas si están en uno serían sin legadas entonces el primer uno de la suma ¿dónde me lo da? A negada, B negada, C indegada O el siguiente uno A negada, B A negada, B C indegada C indegada O O 
+
+¿dónde va a ser el segundo? A B negada y C negada C indegada 
+
+O A, B y C 
+
+Y este también A Y aquí sería costumbre aplicar el arqueodruga a eso La otra sería La otra sería 
+
+Entonces tengo uno en 001 en 010 en 1 0 0 1 1 1 1 1 1 1 1 1 1 O cómo se produce ahí con el arqueodruga Pues sería como sacar factores en un mes y amasar los factores en un mes para tener que decirlo Yo no quiero algo Pues vamos a ver la primera La primera La primera La primera La primera La primera 
+
+Buenas, David Buenas, David Buenas, David Buenas, David Buenas, David 
+
+A ver Otra forma de... En la que pudiamos hacerlo, ¿se acuerdan de cuando generamos el mid de paridad bajo? ¿Cuando nos daban un 1 en mid de paridad bajo? Cuando las entradas eran impares. ¿Aquí, cómo son las entradas? Me da un 0 ¿Aquí, cómo son las entradas? Me da un 1 ¿Cómo son las entradas? Me da un 1 ¿Cómo son las entradas? Los unos, par ¿Cómo son las entradas? ¿Cómo son las entradas? ¿Cómo son las entradas? ¿Cómo son las entradas? Impares 
+
+pero de que? de todas las entradas entonces ahora si que como por analisis decimos que mi suma va a ser igual a perdón, que no estoy poniendo tu marca por allá ah bienvenido adiós 
+
+chanxi yo no sé por donde esta el volador ya está 
+
+y la salida el carril de salida 
+
+vamos viendo a ver ahora si que son distintas formas de diseñar a veces nos quedan los mitérminos a veces nos vamos a dejar no y cuando todo falla pues en una de las listas ok, vamos con el carril de salida primero los mitérminos que seria el carril de salida me da cuando a negarla b si pues es como la a litero 20 la siguiente la siguiente seria a a a, b negada, c a b negada pues es como que el narrador de par es como que el narrador de par diga dipa no porque no es el que nos lo dice nada 
+
+y luego el siguiente seria 
+
+a negada, b negada, c a negada, c, i 
+
+como al revés a, b negada, c, i negada si no va a ser el que nos dice nada y a ok 
+
+aquí si podemos aplicar a que va de b 
+
+y por que a 
+
+donde nos quedaría por ejemplo aquí en estos dos términos la diferencia de a y c nos quedan a y b es igual y entre este y este nos cambiaría y se podía eliminar a ver vamos haciéndola para el carry el que es a a ver si este si no se acarrona vamos a poder acarronar 0 0,1 1,1,0 0,1 serían a, b y c entonces tenemos a negada b y c a negada b c luego en a b negada 
+
+a aquí no a negada c luego a b 
+
+a b aquí a 
+
+voy a hacer así 
+
+entonces aquí si usamos este nos quedaría calidad igual a 
+
+a negada b o 
+
+b c negada o 
+
+a negada c a negada b o b b b b b b b b b b b b b b b b b b b b b 0,1 0,1 0,1 0,1 0,1 0,1 de hecho si ponemos esa y ponemos esta va a ser el mismo techo 
+
+ya habíamos visto la primera que es a y b sin importar el valor de c y me queda a y b que sería este no aquí tenemos a y b 
+
+sin importar el valor de c y nos va a quedar a y b 
+
+aquí tenemos a y c y a y c y sin importar el valor de b tendríamos lo mismo aquí nos quedaría a y b aquí nos quedaría a y c y la otra sería b y c y esta y esta lo que les digo o sea aquella nos va a dar lo mismo que ventajas tiene esta de acá 
+
+que nos ahorramos 
+
+negaciones o sea nos ahorramos las negaciones se fijan son relativamente parecidas estas de acá la diferencia esta es que acá tenemos varias negadas a negada b, c negada 
+
+y aquí pues ya nos ahorramos las negaciones 
+
+entonces básicamente esa sería la 
+
+suma 
+
+recuerden que es recuerden que es importante que aunque sean ecuaciones muy diferentes si la tabla de verdad es la misma funciona 
+
+muy importante estas ecuaciones son hay que ponerlas ahí, tenerlas ahí en un punto cerca entonces la suma la suma seria la exclusiva de las 3 
+
+a exclusiva b exclusiva carrera de entrada y el carrera de salida seria a y b o a y carrera de entrada o b y carrera de entrada 
+
+estas serán como las ecuaciones base junto con las otras que teníamos que eran a exclusiva b para la suma y a y b para el cargo esas 4 ecuaciones son importantes muy bien tú vas hasta aquí sumador restador sumador sumador completo 
+
+entonces esta si las vamos a usar mucho tenedlas ahí a la mano y cuando decida recuerden que por eso les digo que se opuntes a la mano tanto estas ecuaciones sumador completo como las ecuaciones del medio sumador 
+
+sumador 
+
+aquí serían a, a y b aquí serían a y carrera de entrada y aquí serían b y carrera de entrada 
+
+ok recuerden que les había cuando vimos las dispositivos programables hablábamos de los dispositivos a, a prompts bueno, de los dispositivos e prompts los dispositivos e prompts se forman que decíamos que son los que se borran por luz esta es una memoria e prompt ustedes se fijan tiene una ventana, eso que se ve ahí es la memoria, que siente la memoria eso lo voy a pasar ahorita para que lo vean eh, que estaban de hecho, si entran este es el material del componente el uno cachulado y los dos cachulados eran cerámicos, no era plástico como en el y este, la ventanita es de es de de quarts que ahí se ve chip o sea, eso que se ve, ese componente que se ve es la memoria, entonces para borrarla se hacen incidir rayos, un provio de letra y con eso se borraba entonces, si se fijan también, precisamente ese componente eh, tiene se ve de cerca, donde estaba el techo se ve como marcado porque tenía goma, para que no se borraran se les ponían aquí quieta para que no les llegara los bufos entonces se tapaba para que no le llegara los bufos vamos a ir por aquí ¿porque se usaban? ya no se, ya no se ya no se ya no se usan se usaban en lugar de usamos en lugar de efe process vamos a ir por acá pero ahí se cambia ya no, con el ilusión y de hecho que ahorita también casi no se utilizan las las palabras, ya que ya no hay en las flash que son memorias que también te sirven como almacenamiento a largo plazo pero son mucho más raras para leer más bien para escribir la lectura no es el problema porque en mis brazos son mucho más rápidos ¿porque el lío es como el hitbox que se ve ahí que todo? son las líneas de conducción que van hacia las pantas 
+
+para ahí se guardaban los programas cuando yo hice mis exames en los que vine utilizaba una memorial de ese tipo entonces para ir guardando los programas tenía que hacer el cd grabarlos en esa y no van a poder seguir pues siga teniendo su manito no, ya que el computador quiere hacer el cd y ya de hecho fue diferente en mi micro mi micrófono mi micrófono si fue como un procesador son por un microprolador que funciona como un procesador y usar la diferencia de la ala, si ahí van a haber una discusión que es el cd, se puede sumador en serie 
+
+sumador en serie es básicamente lo que comentaba hace rato acá que se puede poner en cascada básicamente es eso donde yo lo que hago es a poner distintas etapas sumadoras, una después de otra para sumar dos palabras de enedict necesito N sumadores para sumar dos palabras de enedict tomando en cuenta que para el mnm simplicativo puedo usar un mnm sumador 
+
+entonces aquí tendríamos operandos donde tengo un mnm sumador a y b0 luego tengo mi suma mi k, luego al siguiente enroje tengo a1 y b1 la suma algo parecido a lo que yo he escuchado acá como operación entonces y así no mi k de salida de aquí, mi k de entrada de acá y a2 de 2 y suma 2 y acá mi k de 2, mi k de 3 de hecho si obligan de que lo tomen como en reves el etapa 0, lo ponen k de 1 el etapa 1 ponen k de 2 pero ahora es básicamente lo mismo ahora es que es que se despoblice 
+
+y lo que decíamos el problema de este tipo de sumadores es que son lentos porque cada una de estos cuadritos tiene su tiempo de propagación y para que mi resultado llegue aquí tienen que haberse realizado todas estas sumas 
+
+este circuito también se conoce como sumador de riso o ripo de hilo 
+
+como sumador de risao ¿qué características tiene un sumador en serio? efecto debido a la propagación de la carretera si trata de un circuito modular no todas son ventajas algunos son ventajas, otros son ventajas el hecho de que sea modular es una ventaja el tiempo que está dado de realizarse la suma crece linearmente deteniendo la número de bits y el tiempo que está dado de realizarse la suma crece linearmente deteniendo la número de bits y el tiempo que está dado de realizarse la suma es el tiempo que está dado de realizarse la suma y la señal de sea o de hilo está al final y el tiempo de desbordamiento eso quiere decir que excedir la cantidad de bits que puedo representar por ejemplo, en este sumador que está en un pizarrón de 3 bits ¿cuál es la cantidad máxima que puedo sumar? 7 7 más 7 y me da 14 entonces 7 más 7 me da 14 y no puedo representar con 3 bits por eso necesito un carril de salida que me de 1 aquí me daría 8 y tengo que poner 8 más 4, 12 más 2 14 ya me daría mi suma ok en el caso de desbordamiento el resultado correcto será el número de n más 1 si mi palabra es de 3 bits y mis palabras son de 3 bits sería 3 más 1 pero si mi palabra es de 16 bits sería 16 más 1 o sea ese carril no incrementa el tamaño de la palabra siempre va a ser 1 ok 
+
+prestador 
+
+básicamente vamos a dar masaje a introducción y continuamos el viernes terminamos de hacer esto el viernes para en la próxima semana yo calculo que el martes 
+
+hacer el 
+
+la práctica la dejamos aquí no hay problema igual me traigo el programador no necesitamos mas que conexiones en todas las partes de la vida se hacen conexiones de luz entonces no hay problema ok 
+
+aquí es un circuito prestador así como es un sumador se va a hacer un circuito aquí yo le voy a entregar otro número de dineros y le voy a entregar como resultado la diferencia entre ellos hay dos formas de hacer así como cuando en el primer parcial vimos dos métodos para prestar decíamos que era el método de la carril negativo y el método de complemento a 2 
+
+entonces también nosotros podemos hacerlo por el método de la carril negativo o por el método de complemento a 2 como se hace realmente en nuestras computadoras que se hace mediante complemento a 2 ¿porque? ¿recuerdan que ya hicimos el complemento a 2? ¿para que el que hubiera que hacer mas de esta por complemento a 2? yo no lo siento ¿porque no hicimos el complemento a 2? exactamente, porque en lugar de hacer la resta lo que hacíamos era una suma sumábamos un número negativo a un positivo y así hicimos la suma o sea no, no lo estamos haciendo entonces por eso nos servía por la 
+
+resta por complemento a 2 y si se acuerdan el procedimiento de complemento a 2 será más que a mi este primero era hacer el complemento a 1 que era invertir el segundo o sea, recordar aquí ya no son sumando sino que son minimando y sustraendo entonces ahí lo que vamos a hacer es quitarle al minimo a lo que lo que indica el sustraendo por lo tanto el término que en definitiva voy a poner en el sustraendo que en este caso sería B tengo que hacer primero el complemento a 1 y luego sumarlo a 1 
+
+para hacer complemento a 2 ok entonces ¿cómo sería nuestro circuito en nuestro diagrama bloques? yo ya tengo un sumador a este sumador yo le voy a poner A que sería al que le voy a restar mi término y lo que le voy a restar el sustraendo lo pongo en B pero hay que hacer un complemento a 1 eso que quiere decir que si estoy comprando el lugar de ponerle voy a poner de negada para hacerla la inversión o sea, los 0 se hacen 1 y el 5 se hace 0 pero aparte yo le voy a meter le voy a sumar un 1 en el medio significativo 
+
+entonces la regla de la resta de complemento a 2 si es 1, ¿de dónde sale? o sea como decíamos, complemento a 1 es la inversión pit-a-bit de mi sustraendo y el complemento a 2 es cuando yo le sumo un 1 al medio significativo 
+
+¿y la fuma entre cuál era? ¿también el valor siempre? ¿cómo? ¿el resultado final cuál era? ah, el resultado final ya decíamos si mi resultado es positivo me va a dar directo el precio del carri y me va a dar directo el valor pero si mi resultado es negativo me va a dar el complemento a 2 si yo quiero conocer cuál es mi resultado en 5 magnitude, tengo que volver a hacer el complemento a 2 para que vede el resultado cuando hagamos la práctica, lo van a ver que será malo yo les voy a decir a ver préstale no sé, a 5 préstale 7 eso les da el resultado y ustedes el resultado que les den hay que hacer el complemento a 2 a mano para ver si se da menos 
+
+ya me dice, bueno, aquí viene como la pregunta es de un gran diagrama bloques de un estado de 2 palabras de 4 bits 
+
+con cuestiones de tiempo se los voy a mostrar aquí, donde decíamos yo voy a tener A, entra directo a los bloques sumadores B, va a entrar negado a los bloques sumadores y como carri de entrada al primer bloque sumado le voy a poner 1 eso que quiere decir que ahora para mi sumador no va a tener sumador, sumador completo si me puede tener sumador completo, sumador completo y en este, en el carri de entrada no va a ser 1, no para hacer el complemento a 2 
+
+entonces, para hacer el sumador restador, que sería la mitad de la parte práctica sería 
+
+utilizando compuertas exo, ¿cómo compuertas exo? ok supongamos que yo tengo esa señal y tengo, este serrano dice atrás de mi compuerta exo donde yo voy a tener una señal en este caso le puse a, pero puede ser cualquier otra, y otra señal que me va a indicar si se invierte o no se invierte entonces si yo seleccioné con un 0 ¿qué va a pasar? si yo tengo un 0 y A es 0 X nos va a dar 0, si yo tengo un 0 y A es 1 X nos va a dar 1, ¿por qué? porque ese cual igual es 0 diferente de su ilusión entonces si seleccioné es 0, A va a pasar a X, si selecté 0, A va a pasar a X, pero ¿qué pasa si selecté 1? si selecté 1 y A es 1 X nos va a dar 0 y si selecté 1 y A es 0, nos va a dar 1 entonces eso quiere decir que cuando selecté 1, A se va a inviarte, entonces vamos a usar esta función lógica para hacer el complemento a 1 y este sería nuestro sumador de esta función yo voy a tener una entrada de selección cuando este en 0 mi carga de entrada va a ser 0 no va a afectar a mi suma y entonces aquí me voy a invertir y voy a sumarle a A, B va a funcionar como sumador cuando yo al selector le ponga 1 aquí con las exclusivas me va a invertir y voy a tener el complemento a 2 con este cabin acá viene entrada en 1 literalmente el selector es como el botón de el frec selecté 0, sumo, selecté 1 y esa es la mitad de la red por el tamaño del cal no alcanzamos el 6 o el 8 no nos da para dar para hacer lo de 4 bits porque solo tenemos 8 salidas entonces no nos alcanza para hacer los 4 bits porque, porque se acuerdan que en casi todas las operaciones exclusivas de las exclusivas vamos a usar poquitas por salida entonces por eso es que no podemos hacer un 16 de 8, no podemos hacer un 4 bits, con un 22 de 10 pero donde el 22 de 10 son muy delicados entonces, y mucho más caros el 16 de 8 prefiero que nos lo hagamos con el 16 de 8 ok bueno, entonces vamos a el viernes vamos a ver como serían las ecuaciones para este circuito o sea, esa es la practica en la mitad vamos a hacer los circuitos vamos a hacer sumador de estado y multiplicador y, esto es con el gal el gal, como se llama? 16 de 8 y con que otro vamos a hacerlos con puertos de arriba con el mismo gal 16 de 8 entonces vamos a tener que ver las ecuaciones de viernes y donde vamos a tener que traer el viernes no, bueno, este viernes vamos a ver ecuaciones de este y del multiplicador entonces ya acuérdense que armado no hay armado estamos escribiendo entonces, malo son las ecuaciones aquí por favor, pongan atención cuando hagamos las ecuaciones, gasten una foto del celular y tomen de foto para que nada de que estén entregando tráquicas tomen en cuenta lo que vimos en clase y no nos quedan con internet que no esté bien entonces entonces, bueno, total la les digo vemos estas ecuaciones, ese sitio ya nada más es todas las ecuaciones y vamos a aplicar las mismas ecuaciones para ver el circuito multiplicador y se lo vamos a enviar sería para el martes si el lunes teníamos lo que nos hacía parte de día ya va a ser lo que hemos hecho no no estas son dos entonces son cinco salidas van a ser van a ser más son estas cuatro, acuérdense que cada una de ellos lleva un cambio de salida entonces sería de hecho, serían tres tres salidas, pero cada una de ellas tiene un cambio de salida seis salidas pero como tienen exclusivas si vamos a descargar en algún punto vamos a descargar un sitio 
+
+ok entonces, le dejamos aquí y nos vemos el próximo viernes en una repasadita de la presentación para aquí 
+
+el producto solo se ve como unir los pines que están ahí si o sea sería poner vas a descargar siete milígips tres para tres para ver tres select o sea serían tres y cuatro cinco en nuestro caso cuatro 

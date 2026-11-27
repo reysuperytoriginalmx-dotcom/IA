@@ -1,0 +1,149 @@
+y en realidad es una falta de energía y yo tengo este switch que va a suceder con el capacitor? no le va a pegar nada porque está abierto entonces tiene una carga inicial verdad? vamos suponiendo que la carga inicial del capacitor es aproximadamente cero ojo! en realidad eso no sucede estoy dando una carga inicial que sucede cuando cierro el switch? iba a llegar toda la cara entonces, cuando cierro el switch vale que se conoce como switch en on entonces el voltaje del capacitor final es aproximadamente igual a in y que sucede cuando regreso el switch a off? se va a ir descalando poco a poco aca hay? cual es el voltaje final? vamos a ponerle off puede ser off entonces se queda con el voltaje entonces se queda cargado con? eh! pero va soltando eh! se va descargando un poco porque se va descargando? porque está conectado aquí no? en teoría que está conectado en el capacitor cuando abre el switch? nada aunque ya sabemos que nada nada si existe va? pero cuando yo abro el switch el voltaje del capacitor en off osea en posición de off el switch que va a hacer con la mucha atención? se va a quedar ahí ok si es verdad que se va a ir descargando pero no se va a descargando por la cuestión del circuito porque en realidad no tiene conectado ningún elemento extra se va a descargando por la calidad del componente y off por algunas cuestiones climatologicas ok? tenemos que estar en una condición eh! presionizada fuertemente para que el tomaritor se pueda descargar a través de la venta de la venta ojo si sucede o lo que se conoce como corrientes de puver pero vale atención esa condición no la vamos a analizar vamos a ir sobre lo ideal que es esta condición estamos todos? si perfecto por lo tanto yo voy a utilizar como interruptor aquí un diodo a un diodo entonces cuando el diodo esté conectado en esta posición orientación como va a cargar el capacitor? pues cuando llegue a este sitio lo va a cargar porque va a quedar paralelado a la fuente por lo tanto como lo va a cargar? positivo negativo negativo lo recuerdo? eso es super importante como va a quedar polarizado el capacitor vale? obviamente aquí vamos a tener que recordar las condiciones de los capacitores eletrolíticos y no el... bueno, perdón, disculpen los polarizados y los polarizados la pregunta obligada es qué tipo de capacitor me conviene utilizar aquí? el eletrolítico pudiera ser eletrolítico lo primero que me gustaría porque son los polarizados lo recuerdo? pero la segunda pregunta obligada es puedo polarizar un capacitor cerámico? puede que no tiene polarizador no puede que no tiene exacto, entonces puedo utilizar cualquiera de los dos recuerdo? pero eso no es el eletrolítico que tiene no pasa nada de retener no, en realidad el eletrolítico se considera el eletrolítico y polarizado porque tiene mejores propiedades para baja frecuencia que para alta frecuencia en realidad ahí está la diferencia entonces puedo usar cualquier tipo de capacitor lo único que debo de cuidar es la frecuencia con la que voy a trabajar ¿lo supo a no? ¿que acabe por todos? si segunda característica del eletrolítico por ser más grande en cuestión de tamaño entonces si puedo tener mayor cantidad de carga a diferencia de un cerámico ¿lo supo a no? pero no siempre los cerámicos pueden soportar hasta kilovolt y un eletrolítico no puede soportar el volt puede polir pues depolir este ¿que acabe por todos? pero bueno esa ya es una cuestión de componentes es una cuestión que deben de considerarla pero va a dejarse de nosotros de manera ideal pues no nos va a causar ningún problema aquí vamos ok, atención 
+
+eso quiere decir entonces que esto sucederá a corriente directa ¿verdad? ¿que sucederá a corriente alterna? bueno si yo lo conecto a corriente alterna pues entonces el diodo ¿en cual semiciclo va a ser casa? en el positivo entonces siempre el semiciclo positivo ¿que va a hacer con el capacitor? se va a cargar ¿verdad? pero ¿que va a suceder cuando se repita el semiciclo positivo? ¿que va a hacer? ¿porque no se va a cargar? porque lo vimos el semiciclo positivo se carga ¿verdad? se va a cargar a en vatic o el contacto el semiciclo positivo ¿que sucede en el semiciclo negativo? se descarga el semiciclo negativo este diodo ¿como va a quedar colabizado? abierto y se queda con todo el voltaje y se va a quedar con todo el voltaje ¿verdad? ¿que va a suceder cuando regrese el semiciclo positivo? ahora se descarga 
+
+ahora se descarga a eso quiere llegar ¿que va a suceder? se va a volver a cargar porque ¿cuál sería su carga inicial? cero sería E su carga inicial es E ah por eso se levanta porque va a armar 2 veces aquí estoy en loco por ahí va, atención pero ¿que va a suceder cuando yo pongo 2 puentes en para de la... 
+
+¿2 que? 2 puentes todo depende porque ya está polarizado directamente ¿verdad? todo el semiciclo positivo va a estar polarizado directamente el diodo por lo tanto va a tender a cargar el capacitor pero cosa curiosa este capacitor ya estaba cargado ¿estaba todo por 2? por lo tanto ¿con cuanto voltaje realmente se queda un diodo? aproximadamente punto 7 punto 3, punto 1 depende mucho del diodo mucha atención ¿que va a suceder si este voltaje pico fuera de 10 volts? ¿con cuanto se va a cargar el capacitor? 1, 2, 3 
+
+1, 2, 3 volts ¿estamos en el color? entonces su carga final de cuanto es? de 10 ¿que va a suceder cuando llega el semiciclo negativo? se va a abrir el ciclilio y se va a quedar con ese cargador ¿que va a suceder cuando comience nuevamente el otro semiciclo? se va a quedar así con los 10 volts vamos a pensar que este nada más es un volt este con cuanto se va a quedar? punto 7 pero ¿cuanto tiene este? 1 y cuanto tiene este? punto 3 ¿quien es mas positivo? el cargador entonces ¿como es el diodo? inverso ¿que va a suceder cuando llegue a 2? va a seguir inverso entonces este capacitor no se va a descargar claro, habría corrientes de uuuu no es tema de quinto ¿pasó con lo? pudiera ser tema de ingeniería cuando llegue en ingeniería se van a acordar de mi van a decir, ah si es cierto me dijo que ahí lo voy a normalizar ojo, ¿que va a hacer cuando llegue a 3? igual por lo tanto va a seguir cargado ah, ¿cuando rompo esta barrera? cuando llegue al máximo es 10 cuando llego al máximo es 10 cuando llego a 10 cuando llego a 10 este con cuanto se queda? con punto 7 ¿cuanto hay aquí? 9.3 en realidad es 9.3 ¿y cuanto hay acá? 9.3 entonces diodo como queda? 9.5 y cuando llegue al 9.3 este capacitor volverá cargado ¿sabes? ¿lo acabo por todos? por lo tanto si se cumple la condición que se va a cargar cargado siempre en el voltaje pico positivo sin importar que se repita el sitio ¿vale? si por fugas habría una corriente inversa si se va a alcanzar a sumar al quebray cambiante lo que dijo su compañero es verdad se van a sumar al quebray cambiante ¿lo compro? osea se va a descargar el capacitor ¿sabes? pero quedarse en algún semiciclo positivo se va a volver a cargar ¿cargado por todos? si ok, buen sentido entonces la corriente directa y la corriente alterna el capacitor siempre va a estar cargado el capacitor siempre va a estar cargado si el capacitor siempre va a estar cargado entonces lo puedo poner en el semiciclo positivo lo puedo considerar como una fuente 
+
+el diodo el diodo también pero el capacitor y ese era como agregar el offset exactamente, por eso el capacitor me va a servir como fuente temporal ojo fuente temporal porque sabemos que las condiciones circuitales van a provocar ¿que? sensual para nosotros, atención si necesitamos cuidar un detalle ¿vale? ¿cuál detalle? nosotros necesitamos que el semiciclo delativo se descargue 
+
+necesitamos que se descargue el capacitor en el semiciclo negativo ¿vale? por lo tanto vamos a poner una configuración muy particular para que en el semiciclo negativo se descargue pues con otro diodo que este inverso y que queda de hecho, vamos a descubrir que en realidad quien descarga es el diodo ¿vale? vamos a ver así que queda claro ¿verdad? como algo el offset natural ¿sale? ahora vamos a ver la definición y yo puedo tener un offset negativo o un offset negativo cambió la... 
+
+y listo, acá hay un error gráfico, otra vez si van a copiar si van a copiar mi circuito concluyendo aquí los circuitos copiados y también los configurados correctamente bien atención este es un polarizado positivo y es un picador positivo, mucho atención ¿de que nos va a fugir este diodo, digo este capacitor? de fuente ¿verdad? 
+
+esto es la evaluación de fuente vamos dando y este va a ser nuestro voltaje en el cual voy a poder variar y por lo tanto yo voy a poder sumar voltajes en la única condición de que el diodo esté conduciendo ¿sale? entonces puedo tener que sería como que yo tengo más cargas que la fuente de acá y entonces yo puedo tener un offset natural o puedo quitar el offset o puedo aumentar el offset listo vamos a ver profesor y esa R es para que se descargue esa R es para que se mantenga cargado 
+
+vamos a este 
+
+¿nos la valen? nos dice este es el fijador positivo ¿nos la valen? y la primera condición dice que en el primer semisigual de ley que es el positivo 
+
+que más o menos lo canalizamos allá pero ahora vamos viendo los llanes del punto de vista fijador ahora va a valer quiere decir que qué carga tengo de este lado 
+
+de qué lado me he agotado? 
+
+no me he agotado 
+
+así es que el semisigual positivo está polarizado de cierta manera por lo tanto ¿qué sucede con el diodo? 
+
+sensativamente ¿qué carga va a obtener? 
+
+por lo tanto el diodo o sea del está bloqueado porque no conduce y no conduce ¿por qué? porque está polarizado inversamente 
+
+por lo tanto nos dice y el capacitor permanece prácticamente descargado ¿estamos acordados? debido a la alta constante de tiempo de ayer este más senso de que descargado se mantiene con la carga anterior o descargado esta condición ¿verdad? pues atención está descargado si yo lo descargue o está cargado si yo previamente lo descargue ¿estamos acordados? por eso hay que tener mucho cuidado con lo que dice aquí yo procuraría mejorar el texto y diría que está cargado con la carga inicial no sabemos si la carga inicial es 0 o si la carga inicial puede ser a algún otro lado digo para acomodar el texto 
+
+bien siguiente ah bueno 
+
+número 2 nos dice 
+
+cuando aparece el semiciclo negativo 
+
+¿se le vale? vamos a encontrarlo de color verde el semiciclo negativo ¿qué sucede? 
+
+se va a cargar el cajito vamos a cambiar la polaridad ¿verdad? y en el día 2 se polariza directamente exactamente 
+
+en el semiciclo negativo vamos a tener ahora 
+
+voy a ponerlo aquí 
+
+vamos a tener ahora 
+
+vamos a ver 
+
+mucha atención ¿qué va a suceder con el diodo? ya va a estar polarizado directamente pero vale mucha atención si está polarizado que le va a hacer este capacitor que habíamos dicho lo va a cargar ¿cómo lo va a cargar? va a cargar 
+
+acuérdate que cargas va a cargar el positivo va a comenzar a cargar el tecavanta 
+
+¿qué cargas tiene aquí? la cargada 
+
+¿se entiende lo de los colores? sí ah no, perdón 
+
+y entonces atención en el semiciclo hay que ir baja la braulio es mía no, la de braulio atención por lo tanto en el semiciclo negativo se carga positivamente por la posición y la condición de la que está el capacitor se carga positivamente el capacitor 
+
+y por lo tanto ¿qué circuito equivalente me queda? 
+
+por la realidad el capacitor se carga positivamente siempre, ¿no? bueno en teoría sí en ese circuito se invierta hasta hasta aquí ¿cómo me queda mi circuito? mi señal alterno original y mi circuito equivalente para este PC ¿verdad? ¿cuál tiene qué capacidad? estaría el resistor y estaría el diodo y bueno pero vale que mi circuito equivalente que es un circuito no con puertas no con puertas es un switch ah pero vale atención si este diodo está en on su resistencia interna ¿cuánto es? muy baja ¿verdad? por lo tanto cualquier resistencia baja conectado con un resistor vamos en equivalente ¿cómo un circuito cerrado? un circuito cerrado o un cortocircuito 
+
+ah si cierto y en que ciclo surgió esto pero en realidad el negativo como cargó el diodo, digo el capacitor digo contigo negativo ¿cuánto con lo? ¿claro por todos? acabo de hacer esto ¿verdad? 
+
+listo ¿con qué carga se cargó el capacitor? 
+
+con Vp 
+
+¿vale? entonces para el punto número 2 o para este instante el voltaje del capacitor ya se cargó aproximadamente igual a Vp ya tengo Vp ¿cuánto con lo? ¿qué va a suceder? ¿qué dijimos que iba a suceder en ese ciclo positivo? se carga tendría que volverse a cargar ¿verdad? ¿cuánto con lo? pero ya está cargado ojo, ya está cargado por lo tanto ¿qué va a suceder en ese ciclo positivo? a ver si no se mueve mucho el dibujo si pero podemos mover aaa la inteligencia de Steve superable más que la inteligencia del Steve atención ¿qué va a suceder en ese ciclo positivo? ¿qué dijimos que lo va a hacer el diodo? el positivo lo va a polarizar si lo polariza inversamente 
+
+entonces ¿qué ciclo me queda? con la resistencia ahí 
+
+y mucha tensión este receptor es super importante ¿verdad? si cuando el circuito está abierto entonces 
+
+es increíble atención ¿cuánto está cargado el capacitor? aproximadamente aproximadamente el MP ¿aproximadamente el MP verdad? atención ¿en qué ciclo estoy? positivo entonces en el ciclo positivo ¿qué voltaje voy a tener como máximo? el MP el MP ¿verdad? por lo tanto el MP de este ciclo positivo más el MP que es la carga previa del capacitor aproximadamente ¿cuánto voy a tener? 2 veces pico pico 2 veces MP 2 veces MP ¿pero va a ver? atención porque ese circuito está abierto y porque este valor resistivo el resistivo en el sentido de que ¿cuánto tiene que ser? una resistencia alta ¿verdad? ¿para qué? para que cuando el circuito está abierto el capacitor no se descarga a través del resistor ¿vale? entonces el resistor tiene que ser lo suficientemente ¿a ver chicos no estoy en el striving? en ningún momento estaba en el striving ¿todo va a ver? por lo tanto comprobamos que en el punto 3 queda nuestro punto 3 desde acá ya no se va a volver a cargar el capacitor ¿verdad? ¿qué iba a suceder? se iba a sumar algebraicamente ¿qué estoy haciendo aquí? sumando algebraicamente gracias fuente este capacitor se va a mantener cargado siempre por siempre que es una señal alterna al entrar ¿se lo ven? cargamos para todos a no tener que apagarlo por favor ¿qué se va a contar en la provincia? 
+
+¡ay! 
+
+¿y Raquel? no, se va a ver ¿por qué? Raquel dijo que se va a ver ¿por qué no va a ver? pues yo me espantaba si todos pusieran torneo es que ayer vi que fue el que... pero es que el torneo no está colado pero los demás que no estamos pero cuantos... pero si todos se han abierto díganle ma, díganle ma esto de verdad tenemos que ir a apoyar a sus amigos si, porque estuvimos a un par también en realidad quien no está en el torneo es de aquí Oscar, Claudio yo sí Ojo estamos aquí porque no coincide con la comunidad y no todos se escribieron hay que comer a ver, a ver ¿quién está en el taller? yo, yo estoy en el de baile ah sí, ellos están justificados todos los que están en el taller al principio están justificados los que están en el torneo están justificados todos están justificados ¿eh? ¿por qué no fuiste? porque yo no el clase no, por eso todos los que están en el torneo pueden ir Oscar ya está bailando ¿a quién se empieza? ah, es cierto pero yo pienso ahorita como a las 8 todos los que no, sí estamos con... lo único que sí podemos hacer es no práctica, por eso no hay práctica hoy 
+
+y profe si tú estás en pareja, puedes quedarte aquí con su reporte diferente, ¿no? sí, pero tengo que hacer el reporte con estos dos no, tú haces tu reporte nada más y pones con quién y si este... ah, o sea yo hago reporte de no ha polarizado y Emilio por ejemplo que está en un equipo hace reporte de polarizado y ya nada más posteriormente se intercambian las conclusiones para que sepan qué sucedió o sea, ¿pongo las conclusiones ya en mi reporte? no, las vamos a comparte, es de compra ah, sí 
+
+pero que cosas la vida pasa de vuelta hasta el final y ya sabes que en el final no te cuentas, esto ya ha pasado y con la maestra que nos ven en torneo ah, eso es todo pues tiene que ser que le hagan videos por día 
+
+¿qué somos, 512 o 512? 512 el de mi colega 
+
+maestras y profes ¿el equipo que quedó campeón nos va a dar puntos? no ¿el equipo que quedó campeón del torneo le van a dar puntos o algo? no, no sé ¿cómo que no? ¿qué tal que ganamos y luego lo vamos a presentar? equipo stick bien, pero cuando tienes un circuito stick ¿qué es lo que es? una banda ¿qué es lo que es? a menos que no sea fácil y no pasa nada es que todo se va a pasar ustedes somos los dos sí, sí vamos a hacer todas las cosas ahora, le agarra, dale pues ya me dijeron que las son las que son las de las 8.30 de hecho ya me acabas de informar que o vamos a ir a las 8.30 ¿qué es lo que es? director que está ahí director? yo lo quiero conocer porque es nuevo y por lo que pasó eso quiero es que necesito saber cómo se hace todo eso de mi equipo si, yo pienso que el gol va a ser lo más lo más correcto por cierto 
+
+ya no confía en ningún nada más, nada más ya les avisé chicas yo les avisé 8.30 8.30 ¿qué? 8.30 ¿qué? ay güey, ¿qué les escucha? profesores, quisieran saber si el director es tu opositor ¿qué quiere ya? no, ya dicen que es el propósito o qué tiene que pasar para que usted sea director tiene que haber una computadora que se pudiera hacer ¿quién quiere ser director? ¿y usted quiere ser director? no nada más quizá lo mejor como de Woody despedida sería bonito pero no no ok, ¿y listos? pues sí espérenme o sea, si les voy a dar un ratito para que les te lluegan algo porque no vamos a poder comer ahí pero no nos vamos a ir todavía vamos, vamos, Andrés, vamos ay no me ofrezco 8.30 conferencia ¿quién va a venir? a las 9, comienza la primera conferencia pero el director quiere hacer la inauguración 10 minutos antes es hijo de vecino no match de hecho, se ve la crew ah bueno de crustación cascaruda 
+
+no, no no vamos a hacer nada yo, ya vení yo no estoy de acuerdo con el que va a ser el director a quien? a quien? jugantes de cocina muy bien bravo 
+
+que voy a ir a matar cebestas Andrés es que el director es un buen día no se, todo el día es fijo no se es que el director es un buen día es que el director es un buen día no se, todo el día es fijo no se es que el director es un buen día no se es que el director es un buen día esto es 300$ ah yo quiero un saludo a mis clientes un saludo bueno, el baltán de cabo bueno, mira no mira acá aquí donde la monta como se cargó a ver entonces, pero me he dado que yo quiera preguntarme como se va a cargar el el aprontor dependiendo del diablo que está más pegado a la gente con el malo es por que jugante del paso anterior que fue el paso anterior la función de el semiciclo en verde que sucede cuando esta el semiciclo en verde cuando esta el semiciclo en verde se carga por un tipo tengo positivo y negativo muy interior en cortos circuitos en cortos circuitos como esto un corto circuito por un resistores y se va a aclarar por lo tanto se va a cargar por el tipo y ya se va a cargar con el aprontor por eso más o menos porque el diablo se queda así pero lo que tiene que ver ya entendí esto pero el milagro y el camisa si está pegado en positivo es negativo ahora es negativo ah pues ya por eso primero empecé explicando esto listo están poniendo los ochecitos ya? aquí abajo? ah bueno el partilio esos son gemas son gemas? es que voy a necesitar como de gema ah que raro pensé que iba a ser el mismo del otro que le llaman don perro ah si ahí venía antes allá afuera están bien caros la verdad la verdad la presa estudiante la verdad es que me hace mucha ya te trajo un amigo listo? ok atención 
+
+bueno se los pique ahora ya se acabó el buen fin ya se acabó el buen fin profe como? no puede estar es que me deben mil ochocientos pesos y no me los ha devuelto porque ustedes me toman si ya puedes saber quien te debe quien te debe neta 
+
+listo hazme hazme vale yo creo que el programador le tenia una cinta doble caro ah si ya sabía que es un poco de crash que es entonces que va a suceder cada semiciclo negativo se va a cargar que va a suceder en cada semiciclo positivo se va a sumar se va a sumar se va a sumar al gibraligamente con la pero como bp ya no puedo cargarlo mas es el botaque pues entonces si va a ser bp mas bp siempre va a ser cargado el caballito siempre de por vida hasta que el mundo se acabe o se apague la fuente si ok atención esta practica sigue siendo con oscilador propio y diodos shocking porque vamos a trabajar solo un oscilador pasamos solo un oscilador si ya sabes hasta que acabo solo ve entonces atención no hasta que acabemos no no no hasta que acabemos el semestre ah ya no se que la practica solo ve ok atención por lo tanto quiere decir que yo voy a tener como salida un nivel de offset que va a ser el botaque del caballito y sobre el botaque del caballito bp de manera ideal bp ahora por lo tanto la magnitud total de todo el sistema 
+
+bp bp bp ok mucha atención en la practica vamos a comprobar lo siguiente que hay aqui un capacitor ah un filter mas altas bueno mas de 10 filtros que hay un circuito 
+
+y sabemos que un capacitor junto con un resistor eh ya los cuentes ehh no quiero sáquelo adiós diodos profe esta aproximadamente igual adiós ah ah la vez muy buena rola ese tau o esa constante de tiempo es la relación que hay de el race que es el tiempo que necesitamos de retención no ah si 
+
+de botaque del caballito bp solo que ese tiempo de retención en realidad esta en relación al tiempo de uno de los enicicos porque recuerden cuando tiene que mantener la carga en el ciclo positivo por lo tanto este sistema funciona o esta en funcion del tiempo o en esta funcion del tiempo pues sabemos que tenemos una señal alterna y por lo tanto yo necesito saber el periodo y como tengo el periodo uno sobre uno sobre que hermoso que hermoso salud salud salud salud y una vez que tenga el periodo que puedo saber el tiempo en el semiciclo en el semiciclo positivo verdad que es el periodo sobre 2 entonces este periodo sobre 2 tiene que ser tiene que ser mucho mayor hasta y sobre los es la condición que debemos de cumplir tiene que ser mayor mucho mayor la condición en electrónica la condición en electrónica por lo regular siempre utilizamos un múltiplo de 10 mínimo 10 máximo el que quiero por lo tanto el mucho más grande es un rango de 10 aproximadamente hasta 100 es como un rango fraco todo esto tiene que ser más grande que el 100 para mantener la carga porque si no, si fuera más pequeño se alcanzaría a descargar bueno la prueba de ingesú va a ser el tabo más pequeño vale pues la agarras agarrar si tenes el pincel pues va a ser infinito el tabo exacto va a ser infinito el tabo y entonces en teoría no importa la raración de frecuencia siempre se va a mantener cargada vamos a probarlo pero ya quemado no? si no será porque se está calentando ya? wow es cierto huele más leca es la randa ahí a ver, queda? si queda anoten esto por favor porque está en el anoten esto por favor agustinator vide profe ¿tienes algo que pedir? no eso mismo por la mano ¿cuánto les costó? 300 ¿cuánto? a ver ¿qué compraron? a ver te ponía su mate de lata así ¿qué dieron estos? nocturn ¿cómo se llaman? nocturn con pedido de Guevara no, no es ángel nocturn ángel de Guevara marimón de losla wow pero nada más hablando con usted que era lo que se iba a quitar y ya ahora que era lo que se iba a quitar para la prueba ingreso ah, creo que me voy a dar clases en tu casa ahora no si como yo bien, está aquí no está hay perdón hay perdón hay perdón yo no voy faltaba el otro narizado y si el cartón no, no, no el otro narizado el que va a hacer es aumentar más el ojo de mi obra porque voy a super por el cartón y hay que hay que no sabe, hay que servir el capacitor es que el caballón va a estar en la segunda fuente como si estuvieras tres fuentes vas a neutralizar la casa de caballón donde vas a entrar es lo mismo que hace el que la saco por cierto, es que me voy a dar clases no de vacaciones no de sabores de la semana de la semana de la semana de la semana ah, no es así es como el gato es como el gato pues de esta no es así o sea que ya es lo último eh mientras lo notan, grabar y todo lo demás voy a los pins a los pins a los baños si porque tienes tres pierdos a depositar a depositar a depositar a depositar a los santos que van a hacer en navidad celebrar a ver, ustedes con quien celebran navidad con mi ex, mi abuelo ok, pero con tu mamá o con tu papá con mi abuelo ah cabrón, pero el día de navidad que haces el mero día es que en la tarde como con mi abuelo y la abuelita me hablo de que tus padres están divorciados no es que como ya se murieron dos como que ah, los abuelitos ah, la chingada de que como, de que estas saliendo a tu papá y de que como que es esto pues que pues que mala onda si, como que tú es un apostador, bailando a puedo y tú no es mi Dios que haces en navidad no no me diré que no es mi Dios si no ah, aquí ah donde que le indicaba a los que esto es que ah, bueno eh que importa que es esto no es de bot es de bot güey, le das a los de bot protéjelo o no güey, mira para aquí tu espantano, tazo no, es un maricón es güey, solo que pedo 
+
+ah, pues es yo lo hace mal la escriba y lo que vele así la saco 
+
+tienes que estar bien dorado o bien voy contando, presidencia cuando entri por la alta este es de más, no es que lo esta conmigo y va a apagarle ah, si mira por la plaza la gente que se respete que va a ser malo 
+
+mango, paca, si no me dan nada me amore del billete 
+
+me amore ya del billete 
+
+pero que cosa la vida da tantas vueltas jejejeje ja ha 
+
+... 
+
+eh, bueno Mira, ¿por qué te haces eso? 
+
+Si es cierto, ya podemos ir entonces ya no hay por ahí para matar ¿Ya? Ya, ya Pero la cuestión es que no te atreves No te puedo matar No te puedo matar No te puedo matar, te atreves como chévere No te puedo matar No te puedo matar Depende ¿Quién te atreves? ¿Quién te atreves? ¿Quién te atreves? No, o sea, el parado de la noche Y ahora con el pausa Esa es la última como... No, y todo el estilo es malo No, es que No, es que No, es que No, es que No, es que No, es que No, es que No, es que No, es que Nivegang Capiente Capiente No harmony Capiente ¿Tenés un sexo en la primera cinta? No, no, no. ¿No? La verdad es que divertimos. La verdad. No tengo ningún problema. Si están en un carnet, me la hago a la luna. Pero que yo explico, no vas a decir nada. ¡Ey! Ya me... ya me has dado ese olor. ¿Y el de la poliña, no? No, no, no. ¿Y el de la poliña? Ya te escolto a la cárcel, voy. Ya te lo pones. Es bueno, me lo pongo aquí. Ya. Pero que cosas... La... la... La verdad, no lo estás... ¡Pi***! Espera, espera. Ahí, ahí. Como... ¿Es la barbara? Sí, es. 
+
+Ya te lo pones. ¿Y ya nos va como a usted? No, no. No, no. 
+
+¿Y leí a la primera? 
+
+No, no. 
+
+No, no. No, no. No, no. No, no. No, no. Turno a ustedes Keshy. 
+
+Como esto... Como en decía docekas y... No, no voy. 
+
+No es que al nivel delero... 
+
+¿Y esta? o sea... 
+
+온다 başka gente 
+
+o👽 insurance 
+
+G morbon esta va day stitching 
+
+ohhhh que cago que es ese jajaja Que친 
+
+A ver, ya nos vamos a decir todo. Chicos, a mí ¿ustedes pueden? Yo no, gracias. No, vale, vale. Ya no te he profesado. Ok, chicos, entonces... ¿Es el LVP a dos? No mames, es LVP, güey. Son dos, son dos. Pero va a haber intermedio cada una de ellas. ¿Y en dónde va a ser? ¿En el gimnasio? No, en el auditorio. Ah, bueno, ¿segundo sí? ¿Son obligatorias? No, no. ¿Tenemos partido? Ah, los que tengan actividad pues no. Podemos dejar a nosotras aquí. ¿A quién el laboratorio? Ese que es para allá no nos dejan. No la quitan. Aquí en Lóker ya no la quitan a nuestro efecto. Dicen que ahí no va. A ver, a somo en el calendario... en teoría no debe haber nadie más. Si es así, si alguien... No, somos la única clase obviamente. ¿Y el cuáles? No más esto que quiero nosotros. El laboratorio es aquí sí. Ok, entonces atención. Sí, y yo me quedo con la llave. Pero por cualquier cosa si otro profesor quisiera venir porque están libres yo les recomiendo que las pongan allá. Y si quieren alguna, algo de su mochila, pues me dicen y no hay problema, yo hago. Yo me quedo con la llave. ¿De qué vamos? O sí te la van a llevar todos. Pues es que... Ya nos vamos. Ya nos vamos a volver. No, pero no estás bajo, que todos ganan y no hacen mochila. Ah, que bueno. ¿A qué volvería? 

@@ -1,0 +1,21 @@
+﻿# Modelos pesados de entrenamiento y voz
+training/jarvis_gguf/
+training/jarvis_gguf_reportes/
+training/lora_model/
+training/lora_model_reportes/
+voz/vosk/
+voz/piper/
+*.safetensors
+*.gguf
+*.bin
+*.onnx
+*.zip
+*.carpa
+*.fst
+*.mdl
+
+# Entornos, cache y respaldos
+venv/
+__pycache__/
+*.log
+respaldo_*/
